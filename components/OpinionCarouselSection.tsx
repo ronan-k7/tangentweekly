@@ -40,7 +40,7 @@ export default function OpinionCarouselSection({
     <section className="fn-sec4-wrap">
       {/* Header with Arrow Controls */}
       <div className="fn-sec4-header">
-        <h2 className="fn-sec4-title">Analysis &amp; Commentary</h2>
+        <h2 className="fn-sec4-title">Latest U.S. &amp; Business Stories</h2>
 
         <div className="fn-sec4-controls">
           <button className="fn-sec4-arrow" onClick={scrollLeft} aria-label="Scroll left">

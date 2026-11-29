@@ -1,4 +1,5 @@
 import React from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -69,6 +70,36 @@ interface CategoryPageProps {
   params: Promise<{
     category: string;
   }>;
+}
+
+export async function generateMetadata({ params }: CategoryPageProps): Promise<Metadata> {
+  const { category: categorySlug } = await params;
+  const info = getCategoryInfoLocal(categorySlug);
+  const title = `${info.name} News & Analysis | Tangent Weekly`;
+  const description = info.description || `Latest ${info.name} news and analysis from Tangent Weekly.`;
+
+  return {
+    title,
+    description,
+    openGraph: {
+      title,
+      description,
+      siteName: "Tangent Weekly",
+      type: "website",
+      images: [
+        {
+          url: "/images/tangentweekly.png",
+          alt: "Tangent Weekly Logo",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: ["/images/tangentweekly.png"],
+    },
+  };
 }
 
 export default async function CategoryPage({ params }: CategoryPageProps) {
@@ -221,11 +252,6 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
               <div>
                 <div className="fn-cat-section-title">
                   <span>Latest News</span>
-                  <div className="fn-section-tabs" style={{ marginBottom: 0 }}>
-                    <span className="fn-section-tab active">All</span>
-                    <span className="fn-section-tab">Analysis</span>
-                    <span className="fn-section-tab">Opinion</span>
-                  </div>
                 </div>
 
                 <div className="fn-cat-scroll-container">

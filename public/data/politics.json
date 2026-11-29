@@ -1,6 +1,116 @@
 [
   {
     "category": "politics",
+    "title": "Voters delivered a rebuke. But Trump is sticking to his agenda",
+    "slug": "voters-delivered-rebuke-trump-sticking-to-his-agenda",
+    "image": "/images/trump-agenda-voter-rebuke.webp",
+    "date": "November 29, 2026",
+    "shortdescription": "Despite midterm election setbacks that signaled voter frustration over living costs and governing style, President Donald Trump and White House advisers insist the administration will press ahead with its core trade, immigration, and deregulation agenda.",
+    "description": [
+      {
+        "subtitle": "White House Signals Continuity After Midterm Setbacks",
+        "text": "Following midterm election results in which voters handed Democrats key congressional gains and signaled frustration over household costs, President Donald Trump has made clear he has no intention of retreating from his central policy agenda. In public remarks and meetings with senior advisers, the president has argued that voters' dissatisfaction reflected unfinished economic work and partisan obstruction rather than a rejection of his core platform on tariffs, border enforcement, deregulation, and federal workforce reductions. White House allies say the administration plans to rely heavily on executive authority, regulatory rule-making, and targeted negotiations with Congress to advance priorities over the next two years. Political strategists note that presidents often face a choice after midterm losses between pivoting toward the political center or doubling down on their base-defining commitments—and Trump appears firmly committed to the latter."
+      },
+      {
+        "subtitle": "Democrats Claim a Mandate for Oversight and Cost Relief",
+        "text": "Democratic leaders and newly elected lawmakers view the election outcome as an unmistakable rebuke of the administration's economic and trade policies, arguing that tariffs and sharp federal spending disputes contributed to voter anxiety. Party strategists point to suburban swing districts where candidates emphasized healthcare affordability, grocery and utility prices, and institutional checks on executive power. With strengthened leverage in Congress, Democrats are preparing a broader agenda of oversight hearings targeting agency operations, tariff exemptions, and White House compliance with federal spending laws. At the same time, Democratic moderates acknowledge that voters also expect practical legislative results rather than non-stop investigations, prompting party leaders to highlight bills aimed at lowering prescription drug, childcare, and housing costs."
+      },
+      {
+        "subtitle": "Tensions Inside the Republican Coalition",
+        "text": "The post-election landscape has also sharpened strategic debates among Republicans on Capitol Hill and in state capitals. While loyalists echo Trump's view that staying aggressive on trade, immigration, and tax policy keeps conservative turnout energized, vulnerable GOP lawmakers from competitive districts have quietly urged the White House to focus more visibly on inflation relief and kitchen-table economics. Business-oriented Republicans have similarly raised concerns that sweeping tariff escalations could raise input costs for manufacturers and farmers ahead of the 2028 cycle. Administration officials counter that reshoring incentives, domestic energy production, and regulatory relief will deliver stronger growth over time, arguing that backing away now would demoralize core supporters."
+      },
+      {
+        "subtitle": "A Polarized Path Toward the Next Two Years",
+        "text": "With divided power in Washington and an assertive White House, political analysts expect the coming legislative session to feature intense clashes over federal budgets, judicial confirmations, and trade authority. Constitutional scholars note that while Congress holds the power of the purse and subpoena authority, the presidency retains wide discretion over trade negotiations, enforcement priorities, and regulatory agencies. For voters across the country, the central test of the next two years will be whether a president determined to stay his course and a Congress emboldened by midterm gains can produce tangible improvements in everyday affordability—or whether Washington settles into prolonged political stalemate."
+      }
+    ],
+    "author": {
+      "name": "Jonathan Hayes",
+      "role": "Chief Political Correspondent",
+      "bio": "Reports on federal policy, executive actions, congressional oversight, and Washington political institutions.",
+      "image": "/images/author-jonathan-hayes.jpg",
+      "slug": "jonathan-hayes",
+      "email": "jonathan.hayes@tangentweekly.com"
+    }
+  },
+  {
+    "category": "politics",
+    "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment",
+    "slug": "supreme-court-decide-assault-weapons-bans-violate-second-amendment",
+    "image": "/images/supreme-court-second-amendment-ruling.webp",
+    "date": "November 29, 2026",
+    "shortdescription": "The U.S. Supreme Court agreed to review whether state bans on certain semiautomatic rifles violate the Second Amendment, setting up a landmark constitutional test with nationwide consequences for state firearm laws.",
+    "description": [
+      {
+        "subtitle": "High Court Takes Up Landmark Second Amendment Case",
+        "text": "The U.S. Supreme Court has agreed to hear a major constitutional challenge that will determine whether state bans on certain semiautomatic rifles, often referred to as assault weapons, violate the Second Amendment. By granting review, the justices stepped into one of the most fiercely contested legal debates in American politics, years after their 2022 Bruen decision reshaped how courts evaluate firearm regulations nationwide. Lower federal appeals courts have largely upheld state-level restrictions in states such as Illinois, Maryland, and Massachusetts, concluding that the regulated rifles are exceptionally dangerous and fall outside traditional constitutional protections. Gun-rights organizations and individual plaintiffs who petitioned the Supreme Court argue that those rulings misapplied precedent by upholding bans on firearms that millions of law-abiding Americans own for self-defense and sporting purposes. A decision is expected before the end of the Court's current term, carrying sweeping implications for state legislatures across the country."
+      },
+      {
+        "subtitle": "Arguments From Challengers and State Officials",
+        "text": "Challengers contend that under the Supreme Court's Bruen standard, the government may only restrict firearms that are both dangerous and unusual, and cannot prohibit arms that are 'in common use' for lawful purposes. Legal briefs filed by gun-rights advocates emphasize that AR-15-style rifles and similar semiautomatic platforms are among the most widely owned firearms in the United States, placing them squarely within Second Amendment protection. State attorneys general and gun-safety organizations counter that high-capacity, military-style semiautomatic rifles enable rapid mass-casualty shootings and differ fundamentally from the handguns addressed in earlier Supreme Court cases. Defenders of the bans argue that throughout American history, legislatures have consistently regulated new and uniquely lethal weapons to protect public safety without infringing the core right of self-defense. Both sides agree that the justices' interpretation of 'common use' and historical analogues will likely govern how lower courts assess future firearm laws."
+      },
+      {
+        "subtitle": "Impact on State Laws and Federal Politics",
+        "text": "Roughly a dozen states and the District of Columbia currently enforce restrictions on the sale or possession of specified semiautomatic rifles and large-capacity magazines, while other states have moved in the opposite direction to expand firearm rights. If the Supreme Court strikes down the challenged ban, legal analysts say similar statutes across blue states—from California and New York to Washington and Connecticut—could face immediate invalidation or renewed injunctions. Conversely, a ruling upholding state authority would bolster legislative efforts in additional states seeking stricter firearm regulations and clarify how far governments may go under the Bruen framework. On Capitol Hill, lawmakers from both parties reacted along familiar lines: Republicans and conservative groups praised the Court for taking up what they view as an overdue defense of constitutional rights, while Democrats and gun-violence prevention advocates warned that overturning state bans would make communities less safe."
+      },
+      {
+        "subtitle": "What to Watch in Oral Arguments",
+        "text": "When the justices hear oral arguments in the coming months, court watchers will closely examine how the conservative majority frames the boundary between individual gun ownership and state police powers. Several justices had previously noted in concurring and dissenting statements that lower courts needed clearer guidance on how to apply Bruen's historical-tradition test to modern firearms. Legal scholars note that the Court's opinion could turn on narrow statutory definitions, the burden of proof required for historical analogues, or whether the justices separate rifle bans from magazine-capacity limits. Regardless of the outcome, the ruling will stand as one of the most consequential Second Amendment decisions in modern Supreme Court history, shaping both constitutional doctrine and the national debate over gun policy for years to come."
+      }
+    ],
+    "author": {
+      "name": "Jonathan Hayes",
+      "role": "Chief Political Correspondent",
+      "bio": "Reports on federal policy, executive actions, congressional oversight, and Washington political institutions.",
+      "image": "/images/author-jonathan-hayes.jpg",
+      "slug": "jonathan-hayes",
+      "email": "jonathan.hayes@tangentweekly.com"
+    }
+  },
+  {
+    "category": "politics",
+    "title": "Hackers got into the Air Force cloud computing system but critical parts not impacted",
+    "slug": "hackers-got-into-air-force-cloud-computing-system-critical-parts-not-impacted",
+    "image": "/images/us-air-force-cloud-cyberattack.webp",
+    "date": "November 29, 2026",
+    "shortdescription": "U.S. Air Force officials confirmed that unauthorized hackers breached an unclassified cloud computing environment, though classified mission networks, weapons systems, and operational command links remained isolated and unaffected.",
+    "description": [
+      {
+        "subtitle": "Air Force Confirms Intrusion Into Unclassified Cloud Environment",
+        "text": "U.S. Air Force cybersecurity officials have confirmed that unauthorized hackers gained access to a segment of the service's cloud computing environment, while emphasizing that critical operational networks and classified defense systems were not compromised. According to defense spokespeople, monitoring teams detected anomalous activity within an administrative and development-oriented cloud environment used for routine coordination, software testing, and unclassified logistics support. Immediate containment protocols were activated to sever external access points, revoke compromised credentials, and isolate affected virtual instances before intruders could pivot toward sensitive military networks. Pentagon officials stressed that the Air Force maintains strict architectural separation between public-facing or administrative cloud enclaves and classified command-and-control infrastructure governing aircraft readiness, satellite communications, and weapons platforms. Even so, confirmation of any breach inside a U.S. military service's cloud architecture triggered an interagency forensic review involving Air Force Cyber Command, the Defense Information Systems Agency, and federal intelligence partners. Lawmakers on Capitol Hill were briefed on the preliminary scope of the incident as investigators worked to establish when the intrusion began, what files or configuration data may have been viewed, and how attackers bypassed initial perimeter safeguards."
+      },
+      {
+        "subtitle": "How Network Segmentation Contained the Breach",
+        "text": "Defense technology specialists noted that the incident underscores the practical value of zero-trust segmentation and air-gapped classification boundaries across modern Pentagon networks. Over the past several years, the Department of Defense has migrated substantial administrative, procurement, and training workloads onto commercial and hybrid cloud platforms to accelerate software deployment and reduce legacy hardware bottlenecks. Because those environments frequently interact with defense contractors, university researchers, and civilian personnel, they present a broader attack surface than closed tactical networks. Cybersecurity analysts explained that once an adversary obtains valid single-sign-on tokens, misconfigured storage permissions, or vulnerable third-party API keys, they can inspect unclassified directories without ever crossing hardware-enforced cross-domain guards into secret or top-secret systems. In this case, Air Force engineers credited automated telemetry and identity-access alerts with flagging lateral movement early enough to prevent broader disruption. Still, former defense cyber officials cautioned that even unclassified administrative environments can contain valuable metadata—including personnel rosters, base schedules, vendor contracts, and software build pipelines—that sophisticated foreign intelligence services can piece together for future espionage or targeted spear-phishing campaigns."
+      },
+      {
+        "subtitle": "Congressional Oversight and Defense Cloud Policy",
+        "text": "News of the intrusion quickly drew scrutiny from members of the House and Senate Armed Services Committees, who have pressed the Pentagon to balance rapid cloud modernization with rigorous contractor accountability. Several lawmakers warned that as the Air Force and sister services expand cloud-based artificial intelligence, predictive maintenance, and digital-engineering programs, adversaries are probing commercial cloud tenants and supply-chain software tools with unprecedented persistence. Committee staffers indicated that upcoming oversight hearings will examine whether commercial cloud providers and third-party defense vendors met mandatory federal security baselines, including continuous monitoring and timely patch enforcement. Defense policy analysts also pointed out that Congress has repeatedly questioned how quickly military agencies rotate administrative credentials and audit legacy contractor integrations across multi-cloud environments. For Pentagon leadership, the political challenge is reassuring lawmakers and taxpayers that accelerating cloud adoption does not introduce unacceptable operational risk. Officials maintained that retreating from modern cloud infrastructure is not an option, arguing instead that automated threat hunting, stricter identity verification, and real-time configuration auditing must evolve alongside every new digital capability."
+      },
+      {
+        "subtitle": "Contractor Supply Chains Under Renewed Scrutiny",
+        "text": "Although Air Force officials have not publicly attributed the breach to a specific nation-state or criminal group, defense cybersecurity researchers noted that military cloud intrusions frequently originate not from flaws in core cloud infrastructure, but from compromised credentials at smaller subcontractors. Across the U.S. defense industrial base, thousands of engineering firms, software integrators, and logistics suppliers maintain portals connected to unclassified military environments. Despite the Pentagon's rollout of the Cybersecurity Maturity Model Certification framework, compliance gaps persist among smaller vendors lacking dedicated round-the-clock security operations centers. Security experts warned that threat actors increasingly target these peripheral partners to harvest valid login sessions, exploit unpatched remote-access appliances, or inject malicious code into routine software updates. Following the Air Force disclosure, defense procurement officials reminded contractors of mandatory incident-reporting timelines and urged immediate audits of privileged service accounts. Industry associations acknowledged that while heightened compliance rules raise administrative costs for smaller suppliers, stronger baseline hygiene across the entire vendor ecosystem has become essential to protecting military readiness."
+      },
+      {
+        "subtitle": "Strategic Context: Cyber Competition Above Kinetic Thresholds",
+        "text": "National security analysts view the Air Force cloud incident as part of a sustained campaign of cyber reconnaissance targeting Western defense ministries, aerospace manufacturers, and critical infrastructure operators. Rather than attempting destructive sabotage that could provoke an immediate military or diplomatic crisis, state-sponsored hacking units routinely seek persistent, low-noise access inside unclassified networks to map organizational structures, track procurement priorities, and identify personnel for future exploitation. Former intelligence officials noted that administrative, logistics, and maintenance data have become high-priority targets in modern military competition because force projection depends heavily on fuel, spare parts, airlift scheduling, and software updates. Even when weapons systems and tactical combat clouds remain untouched, disruption or intelligence leakage within supporting networks can complicate operational planning. Consequently, U.S. Cyber Command and allied defense agencies have increasingly shifted toward proactive 'defend forward' operations—sharing threat indicators rapidly with commercial cloud providers and allied militaries to disrupt adversary infrastructure before intrusions can mature into strategic compromises."
+      },
+      {
+        "subtitle": "Next Steps for Forensic Review and Hardening",
+        "text": "As forensic teams continue reconstructing the timeline of the Air Force cloud breach, military officials emphasized that daily flight operations, training missions, and global readiness remain completely unaffected. Engineers are conducting a comprehensive sweep of user permissions, API keys, and container images across the impacted environment while tightening conditional-access policies and hardware security key requirements for all administrative accounts. Independent cybersecurity observers expect the Air Force to publish an after-action assessment for Congress once investigators confirm whether any personally identifiable information or sensitive contractor records were exfiltrated, triggering required notifications if individuals were affected. Looking ahead, defense analysts say the episode will likely accelerate Pentagon investments in automated cloud-security posture management, immutable audit logging, and stricter isolation between vendor-accessible portals and internal military workflows. For Washington policymakers and military planners alike, the incident reinforces a central lesson of modern defense: protecting critical warfighting systems requires defending every layer of the digital ecosystem—including the unclassified cloud networks that keep the force running every day."
+      }
+    ],
+    "author": {
+      "name": "Jonathan Hayes",
+      "role": "Chief Political Correspondent",
+      "bio": "Reports on federal policy, executive actions, congressional oversight, and Washington political institutions.",
+      "image": "/images/author-jonathan-hayes.jpg",
+      "slug": "jonathan-hayes",
+      "email": "jonathan.hayes@tangentweekly.com"
+    }
+  },
+  {
+    "category": "politics",
     "title": "The Vanity of Alina Habba Mildon",
     "slug": "the-vanity-of-alina-habba-mildon",
     "image": "/images/alina-habba-mildon-hero.webp",

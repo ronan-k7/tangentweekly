@@ -1,6 +1,108 @@
 [
   {
     "category": "world",
+    "title": "Taiwan votes to end ‘nuclear-free homeland’ policy and reopen door to nuclear power use",
+    "slug": "taiwan-votes-end-nuclear-free-homeland-policy-reopen-nuclear-power",
+    "image": "/images/taiwan-nuclear-power-policy-vote.webp",
+    "date": "November 29, 2026",
+    "shortdescription": "Taiwanese lawmakers and voters backed a major energy policy shift ending the island's 'nuclear-free homeland' mandate, reopening the door to nuclear power amid rising electricity demand from semiconductor manufacturing and AI data centers.",
+    "description": [
+      {
+        "subtitle": "Landmark Vote Shifts Taiwan's Energy Strategy",
+        "text": "Taiwan has voted to end its longstanding 'nuclear-free homeland' policy, reopening the legal and regulatory door to nuclear power generation after years of intense political and economic debate. The decision overturns a key pillar of the island's post-2016 energy roadmap, which had required phasing out all nuclear reactors as their operating licenses expired while relying on liquefied natural gas, coal, and expanding renewable energy. Supporters of the policy reversal argued that surging electricity consumption from semiconductor fabs, artificial-intelligence data centers, and advanced manufacturing left Taiwan with too little reserve margin during peak summer demand. Opposition lawmakers and business associations welcomed the vote as a pragmatic step toward stabilizing the power grid and lowering industrial carbon emissions. Environmental and anti-nuclear groups, however, criticized the outcome, warning that seismic risks across the island and unresolved radioactive-waste storage challenges remain serious public-safety concerns."
+      },
+      {
+        "subtitle": "Semiconductor Power Demand and Grid Security",
+        "text": "Energy analysts note that Taiwan's tech-driven economy places extraordinary pressure on its electrical grid. Major chipmakers and electronics suppliers require uninterrupted, high-voltage power around the clock, and business groups have repeatedly warned that reliance on imported fossil fuels—nearly all of which arrive by sea—exposes the island to geopolitical supply disruptions and global price swings. Proponents of keeping nuclear energy in the mix emphasized that extending reactor lifespans or deploying newer small modular reactors could provide steady baseload electricity without adding greenhouse-gas emissions. Under the revised framework, regulators will be permitted to review safety-upgrade applications and consider license extensions for existing facilities, subject to technical inspections and seismic reinforcement."
+      },
+      {
+        "subtitle": "Safety, Waste Storage, and Political Divisions",
+        "text": "Despite the vote, restarting or extending nuclear reactors in Taiwan faces formidable technical and political hurdles. Anti-nuclear advocates and local officials near coastal plant sites stressed that the island sits along the seismically active Pacific Ring of Fire, citing lessons from Japan's 2011 Fukushima disaster. Critics also pointed out that permanent disposal sites for spent nuclear fuel remain unresolved, with local municipalities unwilling to host long-term waste repositories. Governing party officials, who had championed renewable expansion alongside natural gas as a bridge fuel, acknowledged the public mandate while insisting that any future nuclear operations must meet strict international safety benchmarks and independent engineering audits."
+      },
+      {
+        "subtitle": "Regional Implications for Asia's Clean-Energy Transition",
+        "text": "Taiwan's policy pivot mirrors a broader reassessment of nuclear power across East Asia, where Japan and South Korea have also moved to revive or expand reactor fleets to meet industrial power needs and climate targets. Energy economists say the vote will be closely watched by global semiconductor buyers, cloud-computing operators, and foreign investors assessing Taiwan's long-term infrastructure resilience. While building new renewable capacity in offshore wind and solar remains central to Taiwan's energy plans, ending the 'nuclear-free homeland' mandate marks a decisive turning point in how the island balances economic security, climate commitments, and energy independence."
+      }
+    ],
+    "author": {
+      "name": "Gregory Halstead",
+      "role": "Senior Foreign Affairs Correspondent",
+      "bio": "Analyzes international diplomacy, sovereign trade alliances, and geopolitical developments across global capitals.",
+      "image": "/images/author-gregory-halstead.jpg",
+      "slug": "gregory-halstead",
+      "email": "gregory.halstead@tangentweekly.com"
+    }
+  },
+  {
+    "category": "world",
+    "title": "The ICC came up short in vetting judicial candidates, AP reporting finds",
+    "slug": "icc-came-up-short-vetting-judicial-candidates-ap-reporting-finds",
+    "image": "/images/icc-judicial-candidates-vetting.webp",
+    "date": "November 29, 2026",
+    "shortdescription": "An Associated Press investigation found gaps in how the International Criminal Court and member states vetted judicial nominees, raising fresh questions about integrity checks and institutional credibility at The Hague.",
+    "description": [
+      {
+        "subtitle": "Gaps Found in Judicial Candidate Screening",
+        "text": "Reporting by the Associated Press has found that the International Criminal Court and its member-state oversight bodies fell short in thoroughly vetting candidates nominated to serve as judges on the world's permanent war crimes tribunal. According to the investigation, background checks and independent due diligence conducted prior to judicial elections sometimes missed or failed to surface key ethical, professional, or conduct concerns before nominees were placed on the ballot. Because ICC judges preside over complex, politically sensitive prosecutions involving alleged war crimes, crimes against humanity, and genocide, legal experts say rigorous screening is essential to preserving the court's authority. Watchdog groups and former court officials quoted in the reporting noted that while candidates undergo interviews by an advisory committee on nominations, that panel lacks full investigative powers and relies heavily on information self-disclosed by nominees or submitted by sponsoring governments."
+      },
+      {
+        "subtitle": "How Member-State Politics Shape Nominations",
+        "text": "Under the Rome Statute, ICC judges are nominated by individual member countries and elected by the Assembly of States Parties—a process that diplomats acknowledge often involves geopolitical bargaining and reciprocal vote-trading among regional blocs. Critics argue that political horse-trading has at times outweighed strict meritocratic and ethical scrutiny, allowing nominees with limited criminal-trial experience or unresolved workplace controversies to advance. In recent years, the court has faced heightened external pressure over high-profile arrest warrants, budget constraints, and internal workplace-conduct reviews, making judicial credibility even more critical. Defenders of the existing framework point out that the advisory committee on nominations has increasingly issued frank public assessments grading candidates as 'highly qualified,' 'qualified,' or 'not qualified,' though member states remain legally free to vote for nominees regardless of those ratings."
+      },
+      {
+        "subtitle": "Calls for Independent Background Verification",
+        "text": "International legal scholars and civil-society coalitions are now urging member states to overhaul the vetting architecture before the next round of judicial elections at The Hague. Proposed reforms include empowering an independent vetting unit to conduct confidential reference checks, verify professional disciplinary histories, and examine prior judicial or prosecutorial records across national jurisdictions. Advocates also called for clearer rules requiring governments to conduct transparent domestic selection processes rather than appointing politically connected candidates behind closed doors. Several European and Latin American delegations have expressed support for strengthening screening procedures, arguing that stronger safeguards protect both the court's independence and the fairness of proceedings for victims and defendants alike."
+      },
+      {
+        "subtitle": "Institutional Credibility at Stake",
+        "text": "Officials at the International Criminal Court reiterated their commitment to high ethical standards and noted that ongoing governance reviews are aimed at strengthening internal accountability across all branches of the institution. Still, analysts emphasize that meaningful reform depends primarily on the 120-plus member states that nominate and elect the judges, rather than the court's administrative registry alone. As the ICC navigates complex investigations across multiple continents amid intense diplomatic scrutiny, the AP's findings underscore that public confidence in international justice begins with transparent, thorough, and non-politicized vetting of the jurists who wear its robes."
+      }
+    ],
+    "author": {
+      "name": "Gregory Halstead",
+      "role": "Senior Foreign Affairs Correspondent",
+      "bio": "Analyzes international diplomacy, sovereign trade alliances, and geopolitical developments across global capitals.",
+      "image": "/images/author-gregory-halstead.jpg",
+      "slug": "gregory-halstead",
+      "email": "gregory.halstead@tangentweekly.com"
+    }
+  },
+  {
+    "category": "world",
+    "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains",
+    "slug": "spaniards-vote-election-dominated-housing-issues-potential-far-right-gains",
+    "image": "/images/spain-election-housing-politics.webp",
+    "date": "November 29, 2026",
+    "shortdescription": "Voters across Spain cast ballots in a high-stakes election shaped by soaring urban rents, housing shortages, and pre-election polls pointing to potential gains for far-right parties.",
+    "description": [
+      {
+        "subtitle": "Housing Affordability Takes Center Stage at the Polls",
+        "text": "Voters across Spain headed to polling stations in an election dominated by mounting frustration over housing affordability and the prospect of significant gains by far-right political forces. Across major metropolitan centers such as Madrid, Barcelona, Valencia, and Seville, surging apartment rents, short-term tourist rentals, and high mortgage costs have pushed housing to the top of voter concerns ahead of traditional ideological divides. Young professionals and working-class families alike told interviewers outside polling places that stagnant wage growth has made buying or even renting a home increasingly out of reach. Throughout the campaign, competing parties offered sharply contrasting remedies: governing left-leaning coalitions advocated stricter rent caps, taxes on vacant corporate-owned properties, and curbs on short-term vacation apartments, while conservative and market-oriented opponents argued that deregulation, faster land-use approvals, and incentives for private developers are required to expand housing supply."
+      },
+      {
+        "subtitle": "Far-Right Momentum Tests Spain's Coalition Politics",
+        "text": "Alongside the cost-of-living debate, political analysts closely tracked whether far-right parties would expand their vote share and strengthen their leverage in post-election coalition talks. Campaigning on themes of border security, cultural identity, and skepticism toward European Union regulatory mandates, nationalist candidates sought to capitalize on voter disillusionment with established parties. Support appeared strongest in parts of southern and eastern Spain, as well as among voters frustrated by inflation, regional political disputes, and perceptions that mainstream institutions have failed to deliver tangible economic relief. Center-right leaders faced a delicate balancing act throughout the race, trying to win back conservative voters by emphasizing tax cuts and housing deregulation while fielding pointed questions over whether they would form governing alliances with far-right lawmakers if neither bloc wins an outright majority."
+      },
+      {
+        "subtitle": "European Markets and Regional Capitals Watch Closely",
+        "text": "Because Spain is one of the eurozone's largest economies, European Union officials and bond investors are watching the election outcome for signals about fiscal policy, labor regulation, and Madrid's alignment with Brussels. Over the past several years, Spain has posted stronger headline GDP growth than several northern European peers, buoyed by tourism, renewable energy investment, and service exports. Yet economists note that rapid tourism growth has also intensified pressure on urban housing stock, turning economic success into a complicated domestic political issue. Any prolonged coalition deadlock after the vote could delay budget negotiations, infrastructure disbursements, and housing-reform legislation, whereas a decisive governing mandate would clarify Spain's economic and regulatory direction heading into 2027."
+      },
+      {
+        "subtitle": "What Comes Next After Ballots Are Counted",
+        "text": "Under Spain's parliamentary system, fragmented results often trigger weeks of intense bargaining among national and regional parties before a prime minister can secure a parliamentary investiture vote. Political commentators emphasized that turnout among younger urban voters and older rural constituencies will likely prove decisive in determining whether left-wing, center-right, or coalition governments emerge. Regardless of which party ultimately leads the next administration, observers agree that addressing Spain's acute housing shortage—while navigating a more polarized European political landscape—will be the defining test of the incoming government."
+      }
+    ],
+    "author": {
+      "name": "Gregory Halstead",
+      "role": "Senior Foreign Affairs Correspondent",
+      "bio": "Analyzes international diplomacy, sovereign trade alliances, and geopolitical developments across global capitals.",
+      "image": "/images/author-gregory-halstead.jpg",
+      "slug": "gregory-halstead",
+      "email": "gregory.halstead@tangentweekly.com"
+    }
+  },
+  {
+    "category": "world",
     "title": "Libyan army vows retaliation after 2 naval officers die of wounds from Ukrainian drone attack",
     "slug": "libyan-army-vows-retaliation-after-2-naval-officers-die-ukrainian-drone-attack",
     "image": "/images/libyan-army-naval-officers-drone-attack.webp",

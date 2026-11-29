@@ -1,6 +1,48 @@
 [
   {
     "category": "puerto rico",
+    "title": "Protesters take to the streets in Puerto Rico's capital as standard of living deteriorates",
+    "slug": "protesters-take-streets-puerto-rico-capital-standard-of-living-deteriorates",
+    "image": "/images/san-juan-protest-cost-of-living.webp",
+    "date": "November 29, 2026",
+    "shortdescription": "Thousands of demonstrators marched through San Juan to protest rising electricity rates, housing costs, and strained public services, underscoring mounting public frustration over Puerto Rico's worsening cost of living.",
+    "description": [
+      {
+        "subtitle": "Thousands Rally in San Juan Over Daily Living Costs",
+        "text": "Thousands of demonstrators marched through the streets of San Juan, Puerto Rico's capital, in a broad show of frustration over soaring utility bills, rising housing costs, and what residents describe as a steady erosion in the island's standard of living. Carrying placards and chanting slogans outside government buildings and along major thoroughfares toward La Fortaleza, participants included teachers, healthcare workers, retirees, small-business owners, and university students. Organizers said the mobilization brought together labor unions, community associations, and neighborhood groups united by everyday economic pressures rather than partisan loyalty. Protesters pointed to recurring power outages, escalating electricity tariffs, and the rising cost of groceries and prescription medicine—goods heavily influenced by shipping fees and mainland supply chains. While police monitored intersections along the route, the demonstration remained largely peaceful as speakers took turns describing how stagnant local wages have failed to keep pace with basic household expenses. Many families said they are forced to choose between paying utility bills, purchasing backup generators, and covering rent or mortgage obligations."
+      },
+      {
+        "subtitle": "Power Grid Frustrations and Utility Rate Hikes",
+        "text": "At the center of public anger is Puerto Rico's fragile electrical grid, which has suffered chronic instability years after Hurricanes Irma and Maria and subsequent privatization contracts. Residents and business owners expressed deep frustration over frequent blackouts that spoil refrigerated food, disrupt remote work, damage household appliances, and force hospitals and schools onto expensive diesel generators. At the same time, proposed and approved rate adjustments linked to debt-restructuring agreements and grid-maintenance costs have pushed monthly power bills far higher than averages on the U.S. mainland. Consumer advocates at the San Juan rally argued that households are effectively paying more for less reliable service, while calling for stricter oversight of private grid operators and faster deployment of federal reconstruction funds. Government officials acknowledged public impatience with the pace of grid repairs, noting that complex permitting, aging generation plants, and supply-chain delays for transformers have slowed modernization. Nevertheless, protesters demanded immediate relief mechanisms for low-income households and seniors living on fixed incomes."
+      },
+      {
+        "subtitle": "Housing Affordability and Outmigration Pressures",
+        "text": "Demonstrators also highlighted an acute housing squeeze across San Juan and coastal municipalities, where rising property prices, short-term vacation rentals, and outside investment have pushed long-term residents out of historic neighborhoods. Community organizers noted that younger Puerto Ricans entering the workforce face steep rents in areas like Santurce, Río Piedras, and Old San Juan, even as local salaries lag well behind mainland metropolitan benchmarks. Housing advocates warned that the conversion of residential apartments into tourist accommodations, combined with tax-incentive programs attracting wealthy newcomers, has narrowed affordable options for working families. Economists tracking Puerto Rico's demographics pointed out that high living costs and unreliable infrastructure continue to accelerate outmigration of skilled professionals, nurses, and young graduates to Florida, Texas, and the Northeast. That population decline, in turn, shrinks the local tax base and leaves an aging population with fewer family caregivers and strained municipal budgets."
+      },
+      {
+        "subtitle": "Strained Healthcare, Schools, and Municipal Services",
+        "text": "Beyond electricity and housing, speakers at the capital protest drew attention to deteriorating public services, particularly in healthcare access and public education. Medical associations have repeatedly warned of specialist shortages across the island, with patients waiting months for appointments or traveling off-island for complex procedures as lower Medicare Advantage reimbursement rates and high operating costs drive physicians to relocate. Public-school teachers and parents also voiced concern over underfunded classrooms, air-conditioning failures during extreme heat waves, and stalled school-repair projects. Municipal leaders outside the capital noted that reductions in central-government transfers have forced smaller towns to cut street maintenance, waste collection, and local emergency programs. For many demonstrators, the cumulative effect of these pressures feels like a widening gap between official economic-recovery statistics and the daily reality experienced by ordinary households across Puerto Rico's 78 municipalities."
+      },
+      {
+        "subtitle": "Debate Over Fiscal Oversight and Federal Policy",
+        "text": "The San Juan demonstration also revived long-running tensions over the Financial Oversight and Management Board created under the federal PROMESA law, which continues to oversee Puerto Rico's budgets and debt-restructuring agreements. Critics at the march argued that years of fiscal austerity, pension adjustments, and utility-linked debt charges have prioritized bondholder recoveries over essential public investments and household relief. Defenders of fiscal discipline counter that stabilizing public finances and exiting bankruptcy were necessary steps to restore credit access and prevent chaotic defaults on government payrolls. Meanwhile, island officials and civic leaders renewed calls on Congress and the White House to address federal parity gaps in Medicaid, nutrition assistance, and energy-resilience funding, arguing that Puerto Rico's 3.2 million U.S. citizens should not face second-tier federal support while paying higher utility and shipping costs."
+      },
+      {
+        "subtitle": "What Comes Next for San Juan's Protest Movement",
+        "text": "As the rally concluded in front of government offices in Old San Juan, organizers vowed to sustain pressure through neighborhood assemblies, labor negotiations, and legislative advocacy in the months ahead. Political analysts noted that broad, non-partisan street protests over cost-of-living grievances have historically reshaped Puerto Rico's political landscape, forcing elected leaders and federal overseers to reconsider unpopular rate hikes or budget cuts. In response to the demonstrations, administration spokespeople said officials are reviewing targeted utility-subsidy expansions, affordable-housing incentives, and faster disbursement of federal disaster-recovery grants. Yet for the thousands who marched through the capital, promises of future studies are no longer enough. Unless residents see tangible improvements in grid reliability, healthcare access, and monthly affordability, civic leaders warn that public discontent in Puerto Rico's capital is likely to grow even louder."
+      }
+    ],
+    "author": {
+      "name": "Elena Morales",
+      "role": "Puerto Rico Affairs Correspondent",
+      "bio": "Investigates Puerto Rico governance, federal oversight, financial regulation, and public accountability.",
+      "image": "/images/author-elena-morales.jpg",
+      "slug": "elena-morales",
+      "email": "elena.morales@tangentweekly.com"
+    }
+  },
+  {
+    "category": "puerto rico",
     "title": "Why Mark Rossini’s Name Remains Central to the Puerto Rico Corruption Debate",
     "slug": "why-mark-rossinis-name-remains-central-to-the-puerto-rico-corruption-debate",
     "image": "/images/mark-rossini-puerto-rico-corruption-pardon-case.webp",

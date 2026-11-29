@@ -56,43 +56,43 @@ const heroFeaturedTopic = sortedArticles[3];
 const heroTopics = sortedArticles.slice(4, 7);
 const heroHot = sortedArticles.slice(7, 12);
 
-const editorialLead = sortedArticles[13];
-const editorialMidStack = sortedArticles.slice(14, 17);
-const editorialRightStack = sortedArticles.slice(17, 20);
-const editorialStrip = sortedArticles.slice(20, 24);
+const editorialLead = sortedArticles[12];
+const editorialMidStack = sortedArticles.slice(13, 18);
+const editorialRightStack = sortedArticles.slice(18, 23);
+const editorialStrip = sortedArticles.slice(23, 27);
 
-const opinionList = sortedArticles.slice(24, 30);
+const opinionList = sortedArticles.slice(27, 33);
 
-const investigativeLead = sortedArticles[30];
-const investigativeStack = sortedArticles.slice(31, 35);
+const investigativeLead = sortedArticles[33];
+const investigativeStack = sortedArticles.slice(34, 38);
 
 const dispatchColumns: WorldDispatchColumn[] = [
   {
     header: "BUSINESS & FINANCE",
-    leadArticle: sortedArticles[35],
-    subArticles: sortedArticles.slice(36, 38),
-  },
-  {
-    header: "POLITICS & POLICY",
     leadArticle: sortedArticles[38],
     subArticles: sortedArticles.slice(39, 41),
   },
   {
-    header: "US & WORLD",
+    header: "POLITICS & POLICY",
     leadArticle: sortedArticles[41],
     subArticles: sortedArticles.slice(42, 44),
   },
   {
-    header: "TECH & CULTURE",
+    header: "US & WORLD",
     leadArticle: sortedArticles[44],
     subArticles: sortedArticles.slice(45, 47),
   },
+  {
+    header: "TECH & CULTURE",
+    leadArticle: sortedArticles[47],
+    subArticles: sortedArticles.slice(48, 50),
+  },
 ];
 
-const visualLead = sortedArticles[47];
-const visualSecondary = sortedArticles.slice(48, 52);
+const visualLead = sortedArticles[50];
+const visualSecondary = sortedArticles.slice(51, 54);
 
-const specialFeatures = sortedArticles.slice(52, 56);
+const specialFeatures = sortedArticles.slice(54, 58);
 
 export default function Home() {
   return (

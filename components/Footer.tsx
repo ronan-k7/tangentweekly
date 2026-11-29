@@ -20,7 +20,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="fn-footer-tagline">
-              Independent Journalism &amp; Global Market Intelligence.
+              Independent U.S. &amp; World Reporting — Politics, Business, Tech &amp; Accountability.
             </p>
           </div>
         </div>

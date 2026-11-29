@@ -15,9 +15,9 @@ export default function SpecialFeaturesSection({
     <section className="fn-feat-wrap">
       {/* Top Header */}
       <div className="fn-feat-header">
-        <h2 className="fn-feat-title">Markets, Policy &amp; More</h2>
+        <h2 className="fn-feat-title">More From Our Newsroom</h2>
         <Link href="/business" className="fn-feat-more-link">
-          Explore All Stories →
+          View All Business →
         </Link>
       </div>
 

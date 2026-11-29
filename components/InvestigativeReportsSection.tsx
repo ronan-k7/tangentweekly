@@ -32,9 +32,9 @@ export default function InvestigativeReportsSection({
     <section className="fn-sec5-wrap">
       {/* Header */}
       <div className="fn-sec5-header">
-        <h2 className="fn-sec5-title">In-Depth &amp; Investigative Reporting</h2>
-        <Link href="/puertorico" className="fn-sec5-sub-link" style={{ textDecoration: "none" }}>
-          View All Reports →
+        <h2 className="fn-sec5-title">Business, Courts &amp; Policy</h2>
+        <Link href="/us" className="fn-sec5-sub-link" style={{ textDecoration: "none" }}>
+          View All US News →
         </Link>
       </div>
 

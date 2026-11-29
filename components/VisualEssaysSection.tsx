@@ -24,11 +24,11 @@ export default function VisualEssaysSection({
         <div>
           <div className="fn-vis-badge">
             <span className="fn-vis-badge-dot" />
-            FEATURED COVERAGE
+            ARTS &amp; NATIONAL
           </div>
-          <h2 className="fn-vis-title">Culture, Business &amp; World Reports</h2>
+          <h2 className="fn-vis-title">Entertainment &amp; U.S. News</h2>
           <p className="fn-vis-subtitle">
-            Selected reporting on entertainment, financial markets, and international affairs from our editorial desks.
+            Recent coverage of American culture, media, legal rulings, and national developments.
           </p>
         </div>
 
@@ -55,20 +55,16 @@ export default function VisualEssaysSection({
             <div className="fn-vis-author">
               <div>
                 <span className="fn-vis-author-name">{leadArticle.author?.name || "Staff Writer"}</span>
-                <span className="fn-vis-author-role">{leadArticle.author?.role || "Field Photojournalist"}</span>
+                <span className="fn-vis-author-role">{leadArticle.author?.role || "Correspondent"}</span>
               </div>
             </div>
-
-            <Link href={`/${leadCat}/${leadArticle.slug}`} className="fn-vis-btn">
-              Explore Visual Essay →
-            </Link>
           </div>
         </div>
       </div>
 
       {/* 3 Secondary Cards Grid */}
       <div className="fn-vis-grid">
-        {secondaryArticles.map((art, idx) => {
+        {secondaryArticles.slice(0, 3).map((art, idx) => {
           const cat = art.category?.toLowerCase() || "world";
           return (
             <div key={idx} className="fn-vis-card">

@@ -1,6 +1,142 @@
 [
   {
     "category": "technology",
+    "title": "Supermarket refrigerators got hacked. Make sure your smart home devices are secure",
+    "slug": "supermarket-refrigerators-got-hacked-make-sure-smart-home-devices-secure",
+    "image": "/images/supermarket-refrigerators-hacked-smart-home-security.webp",
+    "date": "November 29, 2026",
+    "shortdescription": "After hackers compromised connected supermarket refrigeration units through exposed remote controls, cybersecurity experts warn consumers to lock down smart thermostats, cameras, and connected appliances at home.",
+    "description": [
+      {
+        "subtitle": "Connected Grocery Coolers Exposed by Remote Flaws",
+        "text": "A recent cyberattack that disrupted internet-connected supermarket refrigerators has highlighted how vulnerable everyday operational equipment—and ordinary household smart devices—can be when left on default settings or exposed online. Security researchers reviewing the incident found that attackers gained unauthorized access to commercial refrigeration controllers through poorly secured remote-management portals, allowing them to alter temperature thresholds and trigger operational alarms across retail locations. Although grocery chains moved quickly to restore manual cooling controls and prevent widespread food spoilage, the episode underscored a persistent weakness across Internet of Things hardware: devices built for convenience and remote monitoring frequently ship with weak authentication, outdated firmware, or open network ports. Cybersecurity analysts noted that the same automated scanning tools used to locate commercial building-management controllers routinely probe residential routers for smart thermostats, security cameras, baby monitors, and connected kitchen appliances."
+      },
+      {
+        "subtitle": "Why Smart Home Gadgets Face the Same Risks",
+        "text": "Consumer IoT devices share many of the architectural vulnerabilities seen in commercial refrigeration and industrial sensors. Millions of U.S. households now run dozens of Wi-Fi-connected gadgets—ranging from video doorbells and smart locks to robotic vacuums and connected refrigerators—many of which remain online for years after manufacturers stop issuing security patches. Security specialists explain that hackers rarely target an individual home manually; instead, automated botnets continuously scan the internet for default administrator passwords, unencrypted local APIs, and known router flaws. Once compromised, a single smart appliance can be enlisted into distributed denial-of-service attacks, used to spy on home audio or video feeds, or serve as a stepping stone to laptops and phones sharing the same home Wi-Fi network. Even when manufacturers release firmware fixes, many homeowners never enable automatic updates or check companion apps for security alerts."
+      },
+      {
+        "subtitle": "Practical Steps to Lock Down Your Home Network",
+        "text": "Cybersecurity advisors say consumers do not need advanced technical skills to dramatically reduce their exposure to smart-device intrusions. First, change every default username and password on routers, cameras, and smart appliances, using unique, complex passphrases stored in a password manager. Second, turn on two-factor authentication for all smart-home cloud accounts—especially video doorbells, indoor cameras, and smart locks—so stolen passwords alone cannot grant remote access. Third, place smart-home gadgets on a separate guest Wi-Fi network or dedicated IoT VLAN if your router supports it, isolating appliances from personal computers, work laptops, and banking devices. Finally, enable automatic firmware updates across both your router and connected devices, and disable UPnP (Universal Plug and Play) or unnecessary remote-access ports that expose local devices directly to the wider internet."
+      },
+      {
+        "subtitle": "Stronger Standards Ahead for Connected Devices",
+        "text": "The supermarket refrigeration breach arrives as federal regulators and consumer-protection agencies push for clearer baseline security labels on connected products sold in the United States. Under emerging U.S. Cyber Trust Mark guidelines and international IoT security rules, manufacturers face growing pressure to eliminate universal default passwords, disclose minimum software-support timelines, and provide timely vulnerability patching. Industry analysts welcome those standards but emphasize that millions of older smart gadgets already inside homes and businesses will remain in service for years to come. By treating connected thermostats, appliances, and cameras with the same caution as laptops and smartphones, homeowners can enjoy modern automation without leaving an unlocked digital door for opportunistic hackers."
+      }
+    ],
+    "author": {
+      "name": "Rachel Whitmore",
+      "role": "Senior Technology & AI Correspondent",
+      "bio": "Covers artificial intelligence, cybersecurity, semiconductor supply chains, and enterprise technology policy.",
+      "image": "/images/author-rachel-whitmore.jpg",
+      "slug": "rachel-whitmore",
+      "email": "rachel.whitmore@tangentweekly.com"
+    }
+  },
+  {
+    "category": "technology",
+    "title": "As Apple’s Duo phone is released, here are dos and don’ts for folding phones",
+    "slug": "apple-duo-phone-released-dos-and-donts-folding-phones",
+    "image": "/images/apple-duo-folding-phone-guide.webp",
+    "date": "November 29, 2026",
+    "shortdescription": "With Apple entering the foldable smartphone market with its new Duo device, hardware experts share essential care tips, screen-protection habits, and buying advice for first-time foldable owners.",
+    "description": [
+      {
+        "subtitle": "Apple's Duo Brings Foldables Into the Mainstream",
+        "text": "Apple's release of its long-anticipated Duo foldable smartphone has brought dual-screen and flexible-display hardware into the center of mainstream consumer technology. While Samsung, Google, and Chinese hardware makers have refined book-style and clamshell foldables over several product generations, Apple's entry is expected to introduce millions of longtime iPhone users to flexible OLED panels and precision mechanical hinges for the first time. Hardware engineers and repair specialists note that although modern folding phones are far more durable than early prototypes, they still rely on ultra-thin glass and moving hinge assemblies that behave very differently from rigid slab smartphones. Understanding a few practical habits from day one can significantly extend screen longevity and prevent costly out-of-warranty repairs."
+      },
+      {
+        "subtitle": "The Dos: Smart Habits for Daily Protection",
+        "text": "Repair technicians recommend keeping a few core maintenance practices in mind when using a foldable phone like the Duo. First, do keep the factory-installed inner screen protector intact; unlike rigid glass phones where third-party films are optional, the inner flexible layer on foldables is calibrated specifically for repeated bending. Second, do close the phone gently by pressing near the frame or bezel rather than pushing directly on the center of the soft inner display. Third, do use a slim, hinge-friendly protective case designed by reputable accessory makers, and periodically wipe dust or pocket lint away from the hinge spine with a soft, dry microfiber cloth. Finally, do take advantage of split-screen multitasking, continuity features, and cover-screen quick replies, which reduce unnecessary open-and-close cycles for minor notifications while maximizing battery efficiency."
+      },
+      {
+        "subtitle": "The Don'ts: Common Mistakes That Damage Hinges and Screens",
+        "text": "Hardware teardown specialists also warn against several everyday habits that routinely damage foldable devices. Don't press hard on the inner display with fingernails, styluses not explicitly certified for flexible OLEDs, or sharp objects, as the softer polymer top layer can permanently indent. Don't take a folding phone unprotected into sandy environments such as beaches, dusty workshops, or construction sites, since microscopic grit inside the hinge gear mechanism can grind against internal brushes or lodge beneath the flexible panel. Users should also avoid snapping the device shut with one hand in a way that traps coins, keys, earbuds, or thick screen-cleaning cloths between the two halves. In freezing weather, technicians advise opening the device slowly rather than forcing a cold hinge, allowing flexible display adhesives to warm naturally."
+      },
+      {
+        "subtitle": "What Buyers Should Weigh Before Upgrading",
+        "text": "Beyond daily care, consumer technology analysts suggest evaluating how a foldable fits real-world workflows before paying a flagship premium. Frequent travelers, readers, spreadsheet users, and mobile multitaskers often get the most value from the expanded inner canvas, whereas users who prioritize maximum drop resistance, lighter pocket weight, or the longest battery life per dollar may still prefer traditional slab models. Buyers should also review manufacturer protection plans—such as AppleCare+ or carrier device coverage—since inner-screen replacements remain substantially more expensive than standard smartphone glass swaps. As Apple's Duo sparks a fresh wave of competition across the smartphone industry, mastering these simple dos and don'ts will help early adopters get years of reliable performance out of their folding hardware."
+      }
+    ],
+    "author": {
+      "name": "Rachel Whitmore",
+      "role": "Senior Technology & AI Correspondent",
+      "bio": "Covers artificial intelligence, cybersecurity, semiconductor supply chains, and enterprise technology policy.",
+      "image": "/images/author-rachel-whitmore.jpg",
+      "slug": "rachel-whitmore",
+      "email": "rachel.whitmore@tangentweekly.com"
+    }
+  },
+  {
+    "category": "technology",
+    "title": "Necessities join gifts in Black Friday shopping carts as AI and higher costs steer spending",
+    "slug": "necessities-join-gifts-black-friday-shopping-carts-ai-higher-costs",
+    "image": "/images/black-friday-ai-shopping-carts.webp",
+    "date": "November 29, 2026",
+    "shortdescription": "Everyday essentials shared checkout space with holiday gifts this Black Friday as elevated living costs made shoppers more selective and AI-powered shopping assistants reshaped how consumers compared deals.",
+    "description": [
+      {
+        "subtitle": "Everyday Essentials Share Space With Holiday Gifts",
+        "text": "Shoppers across the United States filled Black Friday carts with paper goods, pantry staples, winter clothing, and household cleaning supplies alongside traditional electronics and toys, reflecting how elevated living costs continue to shape consumer behavior. Retail analytics firms reported that while overall holiday spending remained resilient, households increasingly treated Black Friday promotions as an opportunity to stock up on routine necessities at discounted unit prices. Rather than concentrating exclusively on big-ticket discretionary gifts, budget-conscious families paired small appliances and apparel with bulk household items offered through warehouse clubs and online subscription bundles. Payment processors noted higher order frequency across mass-market retailers that blended holiday doorbusters with everyday staples, suggesting that consumers are stretching seasonal discounts to offset year-round inflation in groceries, utilities, and services."
+      },
+      {
+        "subtitle": "AI Shopping Assistants Reshape Deal Discovery",
+        "text": "Technology played a more visible role in this year's Black Friday rush than in any previous holiday season, with generative AI shopping assistants and automated price trackers guiding millions of purchasing decisions. Consumers relied on conversational search tools embedded in major retail apps, browsers, and independent comparison platforms to verify price histories, summarize product reviews, and locate genuine markdowns across competing storefronts within seconds. E-commerce data showed that traffic referred by AI shopping agents converted at higher rates than traditional keyword searches because shoppers arrived at checkout pages with specific models, budgets, and coupon codes already matched. For retailers, this shift meant less tolerance for inflated reference prices or superficial flash sales, as automated tools quickly flagged deals that failed to beat autumn baseline pricing."
+      },
+      {
+        "subtitle": "Merchants Adapt Pricing and Inventory Algorithms",
+        "text": "Behind the scenes, major retail chains deployed machine-learning demand forecasting and dynamic pricing engines to respond in real time as shoppers compared offers across mobile screens. Logistics teams routed online orders through nearby suburban stores for same-day pickup and rapid local delivery, helping preserve margins by cutting long-distance parcel shipping costs. Retail technology analysts observed that merchants with well-integrated inventory visibility avoided both frustrating out-of-stock notices on popular necessities and excess seasonal inventory that typically forces steep post-holiday clearances. At the same time, consumer advocates raised questions about personalized algorithmic pricing, urging greater transparency when automated systems adjust discounts or promotional bundles based on browsing history and location."
+      },
+      {
+        "subtitle": "A More Calculated Holiday Consumer",
+        "text": "As Black Friday momentum carries into Cyber Monday and December, industry analysts expect the combination of practical spending priorities and AI-assisted price comparison to remain a defining feature of U.S. retail. Economists noted that households are not retreating from holiday traditions, but they are demanding measurable value on every dollar spent—whether buying a smart-home device or restocking household essentials. For technology platforms and retail executives alike, this year's shopping data underscores that artificial intelligence has moved from an experimental novelty to an everyday consumer tool that rewards transparent pricing, reliable fulfillment, and genuine savings."
+      }
+    ],
+    "author": {
+      "name": "Rachel Whitmore",
+      "role": "Senior Technology & AI Correspondent",
+      "bio": "Covers artificial intelligence, cybersecurity, semiconductor supply chains, and enterprise technology policy.",
+      "image": "/images/author-rachel-whitmore.jpg",
+      "slug": "rachel-whitmore",
+      "email": "rachel.whitmore@tangentweekly.com"
+    }
+  },
+  {
+    "category": "technology",
+    "title": "Los Angeles schools block Google’s AI features, consider dropping tech giant’s products",
+    "slug": "los-angeles-schools-block-google-ai-features-consider-dropping-products",
+    "image": "/images/lausd-blocks-google-ai-products.webp",
+    "date": "November 29, 2026",
+    "shortdescription": "The Los Angeles Unified School District has disabled Google's artificial intelligence tools across student accounts and begun evaluating alternatives to Google Workspace and Chromebooks over data privacy, classroom integrity, and vendor-control concerns.",
+    "description": [
+      {
+        "subtitle": "LAUSD Disables Google AI Tools Across District Accounts",
+        "text": "The Los Angeles Unified School District, the second-largest public school system in the United States, has blocked Google's built-in artificial intelligence features across district-managed accounts while signaling that officials are weighing a broader move away from the tech giant's software and hardware ecosystem. District technology leaders confirmed that generative AI assistants, automated writing tools, and conversational search overlays integrated into Workspace for Education have been restricted on student and classroom devices pending a formal review. Administrators cited concerns over student data governance, accuracy of automated answers, and the rapid rollout of AI features directly inside core learning software without sufficient local opt-in controls. For a district serving hundreds of thousands of students across more than a thousand campuses, the decision marks a sharp break from more than a decade of deep reliance on Chromebooks and Google cloud tools. School board members and parent advocates welcomed the pause, arguing that public classrooms should not serve as default testing grounds for commercial AI systems."
+      },
+      {
+        "subtitle": "Privacy, Academic Integrity, and Procurement Concerns",
+        "text": "Behind the district's move is mounting frustration among education officials over how major technology vendors bundle generative AI into existing school contracts. Education privacy advocates have warned that when AI assistants are embedded into document editors, email, and search bars, districts face harder questions about how student prompts, behavioral telemetry, and classroom assignments are logged, retained, or used to refine commercial models. Teachers across Los Angeles also reported growing difficulty distinguishing independent student work from automated summaries and drafted essays, prompting calls for clearer instructional guardrails before AI tools are deployed at scale. Procurement officers noted that evaluating alternatives—ranging from Microsoft education suites to open-source productivity platforms and alternative laptop vendors—reflects a broader push by large urban districts to regain leverage over software pricing and feature toggles. District officials emphasized that any full transition away from Google products would take careful multi-year planning, given extensive teacher training and existing device fleets."
+      },
+      {
+        "subtitle": "Silicon Valley's Education Market Faces Pushback",
+        "text": "Google has long dominated K-12 public education in the United States through affordable Chromebooks and free or low-cost Workspace tiers, giving the company an early foothold with generations of young users. Analysts say Los Angeles' decision sends a warning signal to Big Tech firms racing to monetize and distribute AI assistants across schools, universities, and municipal agencies. Company representatives maintained that Workspace for Education adheres to strict federal student-privacy standards, does not use student data to train public AI models, and provides administrative consoles for districts to disable features. Nevertheless, education technology consultants observed that rapid product updates and default-on AI interfaces have strained trust with school chief information officers who prioritize predictability and compliance. Several other major districts in California and the Northeast are reportedly monitoring Los Angeles' review as they update their own autumn procurement rules and classroom AI policies."
+      },
+      {
+        "subtitle": "What Comes Next for Classrooms and Tech Vendors",
+        "text": "District technology committees are expected to present a formal assessment to the Los Angeles school board early next year detailing vendor alternatives, migration costs, and updated classroom AI guidelines. Rather than banning artificial intelligence altogether, educators say the goal is separating vetted, teacher-led instructional tools from consumer-style assistants embedded across everyday productivity apps. Policy researchers noted that if the nation's second-largest district follows through on reducing its dependence on Google hardware and software, rival enterprise vendors could see rare openings in a market long considered locked in. For now, Los Angeles classrooms continue operating on existing devices with AI features switched off, underscoring a growing consensus among public-sector buyers that school districts—not Silicon Valley product roadmaps—should decide when and how artificial intelligence enters the classroom."
+      }
+    ],
+    "author": {
+      "name": "Rachel Whitmore",
+      "role": "Senior Technology & AI Correspondent",
+      "bio": "Covers artificial intelligence, cybersecurity, semiconductor supply chains, and enterprise technology policy.",
+      "image": "/images/author-rachel-whitmore.jpg",
+      "slug": "rachel-whitmore",
+      "email": "rachel.whitmore@tangentweekly.com"
+    }
+  },
+  {
+    "category": "technology",
     "title": "Anthropic worker claims to have solved a Holy Grail of math problems with the help of AI",
     "slug": "anthropic-worker-holy-grail-math",
     "image": "/images/anthropic-worker-math.webp",

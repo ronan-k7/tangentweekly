@@ -38,9 +38,9 @@ export default function EditorialSelectionSection({
       <div className="fn-section-header">
         <div className="fn-section-title-box">
           <span className="fn-section-kicker">TOP STORIES</span>
-          <h2 className="fn-section-main-heading">National &amp; Global Headlines</h2>
+          <h2 className="fn-section-main-heading">U.S. Politics, Tech &amp; Policy</h2>
           <p className="fn-section-subtitle">
-            Key developments across U.S. politics, global markets, technology, and public accountability.
+            The latest reporting on Washington, artificial intelligence, federal policy, and national affairs.
           </p>
         </div>
 

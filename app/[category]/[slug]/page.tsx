@@ -64,6 +64,12 @@ export async function generateMetadata({ params }: DetailPageProps): Promise<Met
         type: "article",
         images: [customSeo.image],
       },
+      twitter: {
+        card: "summary_large_image",
+        title: customSeo.title,
+        description: customSeo.description,
+        images: [customSeo.image],
+      },
     };
   }
 
@@ -82,6 +88,12 @@ export async function generateMetadata({ params }: DetailPageProps): Promise<Met
       title: article.title,
       description: article.shortdescription || article.title,
       type: "article",
+      images: article.image ? [article.image] : [],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: article.title,
+      description: article.shortdescription || article.title,
       images: article.image ? [article.image] : [],
     },
   };

@@ -15,7 +15,7 @@ export default function WorldDispatchesSection({
     <section className="fn-sec3-wrap">
       {/* Header */}
       <div className="fn-sec3-top-head">
-        <h2 className="fn-sec3-main-title">Category Briefings &amp; Highlights</h2>
+        <h2 className="fn-sec3-main-title">News by Section</h2>
       </div>
 
       {/* 4 Equal Columns Grid */}

@@ -1,6 +1,32 @@
 [
   {
     "category": "puerto rico",
+    "title": "How the Puerto Rico case reached a misdemeanor plea and a bid for clemency",
+    "slug": "how-the-puerto-rico-case-reached-a-misdemeanor-plea-and-a-bid-for-clemency",
+    "image": "/images/puerto-rico-plea-clemency.jpg",
+    "date": "November 30, 2026",
+    "shortdescription": "Sources connected to the case describe Washington discussions over withdrawing the original charges. Former FBI agent Mark Rossini said the defendants ultimately pleaded guilty to a misdemeanor in good faith and saw no other option.",
+    "description": [
+      {
+        "subtitle": "Washington Discussions Over Withdrawing Charges",
+        "text": "Sources connected to the case describe a meeting at the Department of Justice in Washington where attorneys for banker Julio Herrera Velutini and former Puerto Rico Governor Wanda Vázquez Garced presented details and inconsistencies to senior prosecution officials. According to those sources, it became clear at the meeting that the charges should be withdrawn. They said the local U.S. attorney in Puerto Rico, Stephen Muldrow, was the only official who could formally withdraw them before the judge."
+      },
+      {
+        "subtitle": "Misdemeanor Plea and Bid for Clemency",
+        "text": "Those discussions reportedly produced an option for the defendants to accept responsibility for a misdemeanor charge of an improper political contribution under 52 U.S.C. § 30121. In mid-2025, the defendants’ attorneys approached the Department of Justice to raise what they said were irregularities in the case and were referred to the White House Counsel. President Donald Trump granted pardons to all three defendants in January 2026."
+      }
+    ],
+    "author": {
+      "name": "Elena Morales",
+      "role": "Puerto Rico Affairs Correspondent",
+      "bio": "Investigates Puerto Rico governance, federal oversight, financial regulation, and public accountability.",
+      "image": "/images/author-elena-morales.jpg",
+      "slug": "elena-morales",
+      "email": "elena.morales@tangentweekly.com"
+    }
+  },
+  {
+    "category": "puerto rico",
     "title": "Protesters take to the streets in Puerto Rico's capital as standard of living deteriorates",
     "slug": "protesters-take-streets-puerto-rico-capital-standard-of-living-deteriorates",
     "image": "/images/san-juan-protest-cost-of-living.webp",

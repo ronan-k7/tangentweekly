@@ -10,6 +10,7 @@ import OCIFTooFarArticle from "@/components/OCIFTooFarArticle";
 import AlinaHabbaMildonArticle from "@/components/AlinaHabbaMildonArticle";
 import TheVanityOfAlinaHabbaMildonArticle from "@/components/TheVanityOfAlinaHabbaMildonArticle";
 import MarkRossiniArticle from "@/components/MarkRossiniArticle";
+import PuertoRicoPleaClemencyArticle from "@/components/PuertoRicoPleaClemencyArticle";
 
 interface DetailPageProps {
   params: Promise<{
@@ -48,6 +49,12 @@ const CUSTOM_ARTICLE_SEO: Record<string, { title: string; description: string; i
     description:
       "Alina Habba’s rise in Donald Trump’s political circle brings scrutiny to husband Turhan Mildon’s Venezuelan cement contracts and Washington connections.",
     image: "/images/alina-habba.webp",
+  },
+  "how-the-puerto-rico-case-reached-a-misdemeanor-plea-and-a-bid-for-clemency": {
+    title: "How the Puerto Rico Case Reached a Misdemeanor Plea & Clemency Bid | Tangent Weekly",
+    description:
+      "Sources connected to the case describe Washington discussions over withdrawing original charges before a misdemeanor plea and January 2026 presidential pardons.",
+    image: "/images/puerto-rico-plea-clemency.jpg",
   },
 };
 
@@ -130,6 +137,11 @@ export default async function ArticleDetailPage({ params }: DetailPageProps) {
   // Dedicated component for the Mark Rossini article
   if (slug === "why-mark-rossinis-name-remains-central-to-the-puerto-rico-corruption-debate") {
     return <MarkRossiniArticle />;
+  }
+
+  // Dedicated component for the Puerto Rico plea & clemency article
+  if (slug === "how-the-puerto-rico-case-reached-a-misdemeanor-plea-and-a-bid-for-clemency") {
+    return <PuertoRicoPleaClemencyArticle />;
   }
 
 

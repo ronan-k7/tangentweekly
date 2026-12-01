@@ -1,19 +1,27 @@
 [
   {
     "category": "puerto rico",
-    "title": "How the Puerto Rico case reached a misdemeanor plea and a bid for clemency",
-    "slug": "how-the-puerto-rico-case-reached-a-misdemeanor-plea-and-a-bid-for-clemency",
+    "title": "When the Process Becomes the Punishment: The Lawfare Argument in the Herrera Velutini Case",
+    "slug": "when-process-becomes-punishment-lawfare-argument-herrera-velutini-case",
     "image": "/images/puerto-rico-plea-clemency.jpg",
-    "date": "November 30, 2026",
-    "shortdescription": "Sources connected to the case describe Washington discussions over withdrawing the original charges. Former FBI agent Mark Rossini said the defendants ultimately pleaded guilty to a misdemeanor in good faith and saw no other option.",
+    "date": "December 1, 2026",
+    "shortdescription": "Three years of litigation, disputed evidence and lasting personal harm give the defense’s political-prosecution argument its force. The pardons must be considered against the entire course of the case.",
     "description": [
       {
-        "subtitle": "Washington Discussions Over Withdrawing Charges",
-        "text": "Sources connected to the case describe a meeting at the Department of Justice in Washington where attorneys for banker Julio Herrera Velutini and former Puerto Rico Governor Wanda Vázquez Garced presented details and inconsistencies to senior prosecution officials. According to those sources, it became clear at the meeting that the charges should be withdrawn. They said the local U.S. attorney in Puerto Rico, Stephen Muldrow, was the only official who could formally withdraw them before the judge."
+        "subtitle": "From High-Profile Indictment to Misdemeanor Plea and Clemency",
+        "text": "Long before presidential pardons brought an end to federal court proceedings in January 2026, the prosecution of international banker Julio Herrera Velutini, former Puerto Rico Governor Wanda Vázquez Garced, and former FBI agent Mark Rossini had become a flashpoint in debates over federal prosecutorial power. Filed in August 2022 as a sweeping bribery and honest-services fraud indictment tied to Puerto Rico's 2020 gubernatorial race and the island's financial regulator, the case carried intense reputational and commercial consequences from the day charges were unsealed. Years later, after defense challenges to the government's narrative and behind-the-scenes discussions in Washington, the original felony counts gave way to a misdemeanor campaign-finance plea before President Donald Trump granted full pardons. For Herrera Velutini's defenders, that trajectory—from sensational felony accusations to a minor plea and executive clemency—illustrates the core 'lawfare' critique: that the investigative and pretrial process itself functioned as punishment long before any jury ever heard the evidence."
       },
       {
-        "subtitle": "Misdemeanor Plea and Bid for Clemency",
-        "text": "Those discussions reportedly produced an option for the defendants to accept responsibility for a misdemeanor charge of an improper political contribution under 52 U.S.C. § 30121. In mid-2025, the defendants’ attorneys approached the Department of Justice to raise what they said were irregularities in the case and were referred to the White House Counsel. President Donald Trump granted pardons to all three defendants in January 2026."
+        "subtitle": "What the 'Process Is the Punishment' Argument Contends",
+        "text": "Legal scholars and defense advocates who examine the Herrera Velutini matter point to several features commonly cited in 'process as punishment' critiques. When federal authorities announce major public-corruption charges at televised press conferences, they note, the immediate fallout for an international banker can be severe and irreversible—triggering banking restrictions, frozen business relationships, compliance de-risking, and years of mounting legal fees regardless of the eventual courtroom outcome. Defense filings and public statements by co-defendants argued that prosecutors overstated the underlying evidence in initial charging announcements, relied on aggressive legal theories linking political contributions to regulatory personnel changes, and pressed for harsh outcomes even after the felony counts were replaced by a misdemeanor plea. From this perspective, defendants facing prolonged reputational damage and financial attrition may feel compelled to accept a lesser plea simply to end the ordeal, rather than endure years of additional litigation."
+      },
+      {
+        "subtitle": "Prosecutors' Counterargument and the Accountability Debate",
+        "text": "Prosecutors, former Justice Department officials, and anti-corruption watchdogs reject the characterization of the case as improper lawfare, maintaining that the investigation rested on recorded communications, witness interviews, and legitimate concerns over alleged foreign-national campaign influence in Puerto Rico. Defenders of the government's approach emphasize that the 2022 indictment was approved by a federal grand jury and that defendants ultimately entered guilty pleas to a misdemeanor campaign-finance offense under 52 U.S.C. § 30121—an admission that, in their view, reflects real legal exposure rather than baseless persecution. Critics of the January 2026 pardons further argue that executive clemency cut short judicial sentencing and prevented a fuller public airing of the facts, warning that framing every high-profile prosecution as political targeting risks undermining deterrence against public-integrity violations."
+      },
+      {
+        "subtitle": "Unanswered Questions for Puerto Rico and Federal Oversight",
+        "text": "With the federal docket closed, the competing narratives surrounding the Herrera Velutini case highlight why institutional transparency remains essential in Puerto Rico's political and financial life. Neither a negotiated misdemeanor plea nor a presidential pardon resolves every factual dispute in the public record, leaving room for ongoing debate over whether investigators overreached or whether powerful defendants escaped full accountability. Legal analysts say the most constructive path forward is greater openness around investigative timelines, pretrial media guidelines, and prosecutorial charging standards—ensuring that future cases affecting Puerto Rico's governance and banking sector are judged on documented evidence rather than competing political labels."
       }
     ],
     "author": {

@@ -10,7 +10,7 @@ import OCIFTooFarArticle from "@/components/OCIFTooFarArticle";
 import AlinaHabbaMildonArticle from "@/components/AlinaHabbaMildonArticle";
 import TheVanityOfAlinaHabbaMildonArticle from "@/components/TheVanityOfAlinaHabbaMildonArticle";
 import MarkRossiniArticle from "@/components/MarkRossiniArticle";
-import PuertoRicoPleaClemencyArticle from "@/components/PuertoRicoPleaClemencyArticle";
+import HerreraVelutiniLawfareArticle from "@/components/HerreraVelutiniLawfareArticle";
 
 interface DetailPageProps {
   params: Promise<{
@@ -19,7 +19,10 @@ interface DetailPageProps {
   }>;
 }
 
-const CUSTOM_ARTICLE_SEO: Record<string, { title: string; description: string; image: string }> = {
+const CUSTOM_ARTICLE_SEO: Record<
+  string,
+  { title: string; description: string; image: string; keywords?: string[]; canonical?: string }
+> = {
   "did-ocif-go-too-far-the-ultra-vires-claims-against-natalia-zequeira-in-the-nodus-case": {
     title: "Did OCIF Go Too Far? Ultra Vires Claims in the Nodus Case | Tangent Weekly",
     description:
@@ -50,11 +53,23 @@ const CUSTOM_ARTICLE_SEO: Record<string, { title: string; description: string; i
       "Alina Habba’s rise in Donald Trump’s political circle brings scrutiny to husband Turhan Mildon’s Venezuelan cement contracts and Washington connections.",
     image: "/images/alina-habba.webp",
   },
-  "how-the-puerto-rico-case-reached-a-misdemeanor-plea-and-a-bid-for-clemency": {
-    title: "How the Puerto Rico Case Reached a Misdemeanor Plea & Clemency Bid | Tangent Weekly",
+  "when-process-becomes-punishment-lawfare-argument-herrera-velutini-case": {
+    title: "When the Process Becomes the Punishment: The Lawfare Argument | Tangent Weekly",
     description:
-      "Sources connected to the case describe Washington discussions over withdrawing original charges before a misdemeanor plea and January 2026 presidential pardons.",
+      "Three years of litigation, disputed evidence and lasting personal harm give the defense’s political-prosecution argument its force in the Herrera Velutini case.",
     image: "/images/puerto-rico-plea-clemency.jpg",
+    keywords: [
+      "Julio Herrera Velutini",
+      "Wanda Vázquez Garced",
+      "Mark Rossini",
+      "Puerto Rico",
+      "lawfare",
+      "presidential pardon",
+      "OCIF",
+      "Bancrédito",
+      "52 U.S.C. 30121",
+    ],
+    canonical: "https://tangentweekly.com/puertorico/when-process-becomes-punishment-lawfare-argument-herrera-velutini-case",
   },
 };
 
@@ -65,10 +80,14 @@ export async function generateMetadata({ params }: DetailPageProps): Promise<Met
     return {
       title: customSeo.title,
       description: customSeo.description,
+      ...(customSeo.keywords ? { keywords: customSeo.keywords } : {}),
+      ...(customSeo.canonical ? { alternates: { canonical: customSeo.canonical } } : {}),
       openGraph: {
         title: customSeo.title,
         description: customSeo.description,
         type: "article",
+        siteName: "Tangent Weekly",
+        ...(customSeo.canonical ? { url: customSeo.canonical } : {}),
         images: [customSeo.image],
       },
       twitter: {
@@ -139,9 +158,43 @@ export default async function ArticleDetailPage({ params }: DetailPageProps) {
     return <MarkRossiniArticle />;
   }
 
-  // Dedicated component for the Puerto Rico plea & clemency article
-  if (slug === "how-the-puerto-rico-case-reached-a-misdemeanor-plea-and-a-bid-for-clemency") {
-    return <PuertoRicoPleaClemencyArticle />;
+  // Dedicated component for the Herrera Velutini lawfare article
+  if (slug === "when-process-becomes-punishment-lawfare-argument-herrera-velutini-case") {
+    const jsonLd = {
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      headline: "When the Process Becomes the Punishment: The Lawfare Argument in the Herrera Velutini Case",
+      description:
+        "Three years of litigation, disputed evidence and lasting personal harm give the defense’s political-prosecution argument its force in the Herrera Velutini case.",
+      image: ["https://tangentweekly.com/images/puerto-rico-plea-clemency.jpg"],
+      datePublished: "2026-12-01T00:00:00Z",
+      dateModified: "2026-12-01T00:00:00Z",
+      author: {
+        "@type": "Organization",
+        name: "Tangent Weekly",
+      },
+      publisher: {
+        "@type": "Organization",
+        name: "Tangent Weekly",
+        logo: {
+          "@type": "ImageObject",
+          url: "https://tangentweekly.com/images/tangentweekly.png",
+        },
+      },
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": "https://tangentweekly.com/puertorico/when-process-becomes-punishment-lawfare-argument-herrera-velutini-case",
+      },
+    };
+    return (
+      <>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        <HerreraVelutiniLawfareArticle />
+      </>
+    );
   }
 
 

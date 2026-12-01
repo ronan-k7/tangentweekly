@@ -124,7 +124,7 @@ const HerreraVelutiniLawfareArticle: React.FC = () => (
           <div className="fn-art-hero-img-new" style={{ marginBottom: "6px" }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/puerto-rico-plea-clemency.jpg"
+              src="/images/julio-herrera-velutini-lawfare-case.jpg"
               alt="When the Process Becomes the Punishment: The Lawfare Argument in the Herrera Velutini Case"
             />
           </div>

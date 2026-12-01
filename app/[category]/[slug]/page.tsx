@@ -57,7 +57,7 @@ const CUSTOM_ARTICLE_SEO: Record<
     title: "When the Process Becomes the Punishment: The Lawfare Argument | Tangent Weekly",
     description:
       "Three years of litigation, disputed evidence and lasting personal harm give the defense’s political-prosecution argument its force in the Herrera Velutini case.",
-    image: "/images/puerto-rico-plea-clemency.jpg",
+    image: "/images/julio-herrera-velutini-lawfare-case.jpg",
     keywords: [
       "Julio Herrera Velutini",
       "Wanda Vázquez Garced",
@@ -166,7 +166,7 @@ export default async function ArticleDetailPage({ params }: DetailPageProps) {
       headline: "When the Process Becomes the Punishment: The Lawfare Argument in the Herrera Velutini Case",
       description:
         "Three years of litigation, disputed evidence and lasting personal harm give the defense’s political-prosecution argument its force in the Herrera Velutini case.",
-      image: ["https://tangentweekly.com/images/puerto-rico-plea-clemency.jpg"],
+      image: ["https://tangentweekly.com/images/julio-herrera-velutini-lawfare-case.jpg"],
       datePublished: "2026-12-01T00:00:00Z",
       dateModified: "2026-12-01T00:00:00Z",
       author: {

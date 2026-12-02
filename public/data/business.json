@@ -1,6 +1,48 @@
 [
   {
     "category": "business",
+    "title": "Global Corporate Borrowing Hits Record Pace as AI Infrastructure Demand Meets Higher-for-Longer Bond Yields",
+    "slug": "global-corporate-borrowing-ai-infrastructure-higher-bond-yields",
+    "image": "/images/global-corporate-borrowing-ai-bond-yields.webp",
+    "date": "December 2, 2026",
+    "shortdescription": "Major technology firms, utilities, and industrial borrowers are tapping global bond and private credit markets at record levels to fund AI data centers and grid expansion, even as elevated sovereign yields reshape corporate financing strategies.",
+    "description": [
+      {
+        "subtitle": "Borrowing Surge Defies Elevated Benchmark Yields",
+        "text": "Global corporate debt issuance has climbed toward historic highs in late 2026 as multinational companies, technology hyperscalers, and energy utilities race to lock in long-term capital despite sovereign bond yields remaining anchored near multi-decade peaks. Across New York, London, Frankfurt, and Tokyo, investment-grade syndication desks have handled heavy weekly calendars of multi-tranche bond offerings, underscoring how structural capital demands are overriding traditional rate sensitivity. Rather than waiting for central banks to deliver aggressive interest-rate cuts that fiscal deficits and persistent energy demand have kept off the table, corporate treasurers have adapted to a higher-for-longer borrowing paradigm. Institutional fixed-income strategists note that 10-year government bond yields in the United States and major European economies continue to set a firm floor under corporate borrowing costs. Yet investor appetite for high-grade corporate paper has remained remarkably resilient, supported by pension funds, insurers, and global asset managers eager to capture attractive all-in yields before credit spreads tighten further. For chief financial officers, the calculus has shifted from timing the bottom of the rate cycle to securing reliable multi-year funding capacity for capital-intensive growth projects."
+      },
+      {
+        "subtitle": "The AI Capex Boom and Energy Grid Expansion",
+        "text": "At the center of the borrowing wave is an unprecedented wave of capital expenditure tied to artificial intelligence infrastructure, hyperscale data centers, semiconductor fabrication, and electrical grid modernization. Technology giants and cloud operators that once relied almost exclusively on internal cash flows to finance expansion are increasingly turning to public bond markets, project-finance vehicles, and structured lease-backed debt to spread the multi-billion-dollar cost of next-generation compute clusters. Each flagship data-center campus requires massive upfront outlays not only for specialized processors and cooling systems, but also for dedicated substations, high-voltage transmission lines, and long-term power purchase agreements. Regulated utilities and independent power producers across North America and Europe have followed suit, issuing tens of billions in green and infrastructure bonds to expand generation capacity and reinforce aging distribution networks strained by round-the-clock data-center loads. Analysts at major rating agencies observe that while tech issuers carry fortress balance sheets and substantial cash reserves, the sheer scale of combined AI and energy transition capex has created a sustained supply pipeline that is reshaping global fixed-income benchmarks."
+      },
+      {
+        "subtitle": "Private Credit Tightens Standards Amid Rising Dispersion",
+        "text": "While top-tier investment-grade borrowers enjoy deep liquidity and narrow spreads, conditions look markedly different further down the credit spectrum. In the rapidly expanding private credit market—now a cornerstone of middle-market and leveraged corporate financing—direct lenders are becoming noticeably more selective as elevated base rates squeeze interest coverage ratios at highly leveraged companies. Fund managers report sharper dispersion between resilient cash-generative businesses and cyclical borrowers carrying floating-rate debt loads originated during the ultra-low-rate era. Rather than competing solely on leverage multiples or covenant-lite terms, institutional private-credit providers are demanding stronger structural protections, tighter maintenance covenants, and higher equity cushions from private-equity sponsors. Industry surveys indicate that while overall corporate default rates remain contained compared with historical recessions, distressed exchanges and liability-management exercises have become more frequent among lower-rated issuers facing 2027 and 2028 maturity walls. Market participants warn that refinancing risk is no longer uniform: companies with pricing power and clear AI or infrastructure tailwinds can roll over debt smoothly, whereas over-leveraged retail, legacy media, and office-exposed borrowers face steep repricing."
+      },
+      {
+        "subtitle": "Front-Running Rate Volatility Across Emerging and OECD Markets",
+        "text": "The rush to issue debt has extended well beyond Wall Street and European financial centers. Across major emerging economies and OECD markets—including India, parts of Southeast Asia, and Latin America—corporate bond issuance surged through the autumn as domestic champions sought to front-run potential currency swings and central-bank policy recalibrations. In several Asian markets, infrastructure conglomerates and non-bank financial companies accelerated local-currency bond sales to lock in predictable funding costs ahead of year-end liquidity tightening. Sovereign debt managers have simultaneously maintained heavy auction schedules to finance defense, industrial policy, and public infrastructure commitments, creating intense competition for institutional savings. Economists at international policy bodies note that this dual supply of government and corporate paper is keeping term premiums elevated across the yield curve. Even so, cross-border capital flows into high-grade emerging-market corporate issuers have held steady, aided by improved sovereign foreign-exchange buffers and disciplined corporate balance-sheet management compared with prior tightening cycles."
+      },
+      {
+        "subtitle": "Global Banks Reclaim Infrastructure and Adapt Balance Sheets",
+        "text": "For major commercial and investment banks, the boom in debt capital markets has provided a welcome boost to underwriting and advisory fees after several uneven years for mergers and acquisitions. At the same time, global lenders are actively reshaping their operational footprints to capture recurring transaction revenues and strengthen regulatory resilience. Several bank consortia have moved to reclaim stakes in post-trade financial market infrastructure—including clearing, settlement, and trade-reporting platforms—from private-equity owners and independent exchanges, seeking greater control over rising technology and compliance costs. Simultaneously, large universal banks are expanding collaborations in tokenized collateral, intraday repo settlement, and automated treasury services to help corporate clients manage liquidity more efficiently in a 5-percent-yield world. Banking supervisors continue to monitor commercial real estate exposures and non-bank financial intermediary credit lines closely, reminding lenders that rapid growth in private-credit warehouse facilities ties traditional bank balance sheets indirectly to leveraged corporate borrowers."
+      },
+      {
+        "subtitle": "What Treasurers and Investors Watch Heading Into 2027",
+        "text": "As markets look ahead to 2027, fixed-income strategists emphasize that credit selection, balance-sheet flexibility, and cash-flow durability will define winners and losers across global corporate debt. With central banks signaling caution on rapid rate reductions and sovereign borrowing needs remaining historically high, corporate treasurers are extending average debt maturities, laddering refinancing schedules, and diversifying across currencies and investor bases. Investors, meanwhile, are demanding clearer proof that massive AI-related capital outlays will translate into durable productivity gains and incremental free cash flow over the medium term. Should corporate earnings remain solid and inflation stay contained, credit markets appear well positioned to absorb record issuance without systemic strain. Yet if economic growth cools faster than anticipated or long-term bond yields spike on fiscal concerns, the divide between cash-rich infrastructure leaders and heavily indebted laggards could widen sharply—testing the resilience of both public bond markets and the multi-trillion-dollar private-credit ecosystem."
+      }
+    ],
+    "author": {
+      "name": "Daniel Mercer",
+      "role": "Senior Business & Markets Correspondent",
+      "bio": "Covers Wall Street, corporate governance, global capital markets, and macroeconomic policy for Tangent Weekly.",
+      "image": "/images/author-daniel-mercer.jpg",
+      "slug": "daniel-mercer",
+      "email": "daniel.mercer@tangentweekly.com"
+    }
+  },
+  {
+    "category": "business",
     "title": "UK’s biggest-spending government department confirms it was hit by a cyberattack",
     "slug": "uk-biggest-spending-government-department-confirms-cyberattack",
     "image": "/images/uk-government-department-cyberattack.webp",

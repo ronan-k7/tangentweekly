@@ -1,6 +1,48 @@
 [
   {
     "category": "technology",
+    "title": "South Korean battery maker LG Energy Solution resumes production following cyberattack",
+    "slug": "south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack",
+    "image": "/images/lg-energy-solution-resumes-production-cyberattack.webp",
+    "date": "December 7, 2026",
+    "shortdescription": "LG Energy Solution has restarted operations at seven of its 15 global battery manufacturing plants after a suspected ransomware cyberattack forced a preemptive worldwide shutdown across its production network.",
+    "description": [
+      {
+        "subtitle": "Phased Restart Begins Across Seven Global Battery Plants",
+        "text": "South Korean electric-vehicle battery giant LG Energy Solution has begun restoring manufacturing operations across its global footprint, restarting production lines at seven of its 15 worldwide facilities after an external cyberattack forced a sweeping, precautionary shutdown. The company—one of the largest suppliers of lithium-ion cells to major global automakers—detected unauthorized network activity targeting its corporate computer systems in the early hours of Sunday. Within hours, cybersecurity teams moved to isolate affected servers and temporarily suspended plant operations to prevent malicious code from crossing into automated factory-floor controls. By Monday afternoon, forensic inspections and system integrity checks were completed at seven sites, clearing the way for production to resume. Company officials said the remaining eight manufacturing plants will come back online sequentially once engineering and security teams verify that each site’s local networks, manufacturing execution systems, and quality-control databases are completely clean."
+      },
+      {
+        "subtitle": "Preemptive Worldwide Shutdown to Protect Automated Lines",
+        "text": "Rather than waiting to see whether the intrusion—suspected by industry observers to be a ransomware attempt—would encrypt production servers, LG Energy Solution opted for an aggressive containment posture across all domestic and international sites. Its manufacturing network spans South Korea, the United States, China, Poland, Canada, and Indonesia, supplying cells and battery packs for electric vehicles and grid-scale energy storage systems. Because modern battery gigafactories rely on tightly synchronized industrial automation, robotic electrode coating, automated optical inspection, and real-time thermal monitoring, even brief network contamination can corrupt calibration records or halt chemical mixing lines. By severing inter-site connectivity and powering down vulnerable administrative links immediately, management sought to ensure that any malware remained trapped in corporate IT segments rather than reaching operational technology on the factory floor. While a definitive timetable for 100 percent normalization across all 15 plants has not yet been finalized, executives emphasized that protecting equipment integrity and worker safety took precedence over short-term output targets."
+      },
+      {
+        "subtitle": "Precautionary Checks Ripple Across LG Group Affiliates",
+        "text": "The incident also triggered heightened digital vigilance across sister companies within the wider LG conglomerate. Affiliate firms including LG Electronics and group IT services provider LG CNS conducted precautionary security inspections and temporarily disrupted parts of their virtual desktop infrastructure while verifying that shared enterprise identity systems had not been compromised. Technology analysts in Seoul noted that large South Korean chaebol groups frequently share centralized authentication directories, cloud gateways, and vendor support channels, making rapid cross-affiliate verification essential whenever one subsidiary detects an active intrusion. Security teams across the group deployed updated intrusion-response software, rotated administrative credentials, and audited remote-access logs to ensure attackers could not pivot laterally between corporate networks. LG CNS specialists assisted directly in containing the incident and coordinating forensic telemetry across regional data centers."
+      },
+      {
+        "subtitle": "KISA Investigation and Suspected Ransomware Vectors",
+        "text": "LG Energy Solution confirmed that it is working closely with South Korean cybersecurity authorities, including the Korea Internet & Security Agency (KISA), to trace the origin of the attack, determine how intruders gained initial access, and assess whether any proprietary manufacturing data or corporate files were exfiltrated. Under South Korean law, companies experiencing significant network intrusions are required to report incidents promptly to national cyber-response agencies so threat indicators can be shared with other critical infrastructure operators. While officials have not publicly attributed the breach to a named ransomware syndicate or state-sponsored group, cybersecurity researchers point out that high-value battery and semiconductor manufacturers have become prime targets for extortion gangs seeking maximum operational leverage. Factories operating on just-in-time delivery schedules for global automakers face immense commercial pressure to restore output quickly—a dynamic threat actors routinely attempt to exploit during ransom negotiations."
+      },
+      {
+        "subtitle": "Automaker Supply Chains and Inventory Buffers Tested",
+        "text": "Global automotive partners and energy-storage developers closely monitored the phased restart for signs of downstream delivery delays. Because LG Energy Solution supplies battery cells to leading North American, European, and Asian vehicle brands, an extended multi-week outage across its 15 facilities could have forced assembly-line slowdowns at customer plants already managing tight component inventories. Automotive supply-chain analysts noted that most major carmakers maintain short-term buffer stocks of finished battery modules at regional logistics hubs, which likely cushioned the initial 24-to-48-hour halt. However, the episode underscored how dependent electrified vehicle production has become on uninterrupted digital uptime at a handful of tier-one cell makers. Procurement executives at several automakers are expected to review cyber-resilience clauses, disaster-recovery drills, and backup cell allocations with battery suppliers in the wake of the disruption."
+      },
+      {
+        "subtitle": "Lessons for Industrial OT-IT Segmentation and Cyber Resilience",
+        "text": "Cybersecurity specialists say LG Energy Solution’s swift isolation of its plants offers a textbook case study in why strict separation between corporate information technology (IT) and factory operational technology (OT) is vital for modern manufacturing. As battery factories adopt cloud-connected predictive maintenance, AI-driven defect detection, and remote vendor diagnostics, the traditional air gap between office networks and assembly lines has narrowed dramatically. Security architects emphasize that manufacturers must enforce zero-trust micro-segmentation, immutable offline backups for programmable logic controllers, and hardware-enforced multifactor authentication for all remote engineering sessions. As LG Energy Solution brings its remaining eight facilities back online after rigorous safety verification, the incident serves as a stark reminder across global manufacturing that cyber defense is now inseparable from physical supply-chain continuity."
+      }
+    ],
+    "author": {
+      "name": "Rachel Whitmore",
+      "role": "Senior Technology & AI Correspondent",
+      "bio": "Covers artificial intelligence, cybersecurity, semiconductor supply chains, and enterprise technology policy.",
+      "image": "/images/author-rachel-whitmore.jpg",
+      "slug": "rachel-whitmore",
+      "email": "rachel.whitmore@tangentweekly.com"
+    }
+  },
+  {
+    "category": "technology",
     "title": "Supermarket refrigerators got hacked. Make sure your smart home devices are secure",
     "slug": "supermarket-refrigerators-got-hacked-make-sure-smart-home-devices-secure",
     "image": "/images/supermarket-refrigerators-hacked-smart-home-security.webp",

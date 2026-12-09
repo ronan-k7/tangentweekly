@@ -1,6 +1,36 @@
 [
   {
     "category": "entertainment",
+    "title": "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300', dies at 69",
+    "slug": "comic-book-icon-frank-miller-creator-of-sin-city-and-300-dies-at-69",
+    "image": "/images/frank-miller-sin-city-300-tribute.webp",
+    "date": "December 9, 2026",
+    "shortdescription": "Influential writer, artist, and filmmaker Frank Miller, whose noir-drenched graphic novels Sin City, 300, and The Dark Knight Returns reshaped modern comics and Hollywood cinema, has died at 69 in New York.",
+    "description": [
+      {
+        "subtitle": "A Visionary Who Redefined Modern Comics",
+        "text": "Frank Miller, the pioneering comic book writer, artist, and filmmaker whose stark visual style and uncompromising noir storytelling transformed sequential art into a mainstream literary and cinematic force, has died at the age of 69. According to his brother, Steve Miller, the creator passed away on December 6, 2026, at a hospital in New York from atherosclerotic cardiovascular disease. Over a career spanning nearly five decades, Miller upended superhero conventions with gritty realism, stark chiaroscuro brushwork, and cinematic pacing that influenced generations of illustrators and directors alike. Tributes poured in from comic creators, publishers, and Hollywood collaborators who credited him with proving that graphic novels could command both critical prestige and global box-office power."
+      },
+      {
+        "subtitle": "From Daredevil and Batman to Creator-Owned Classics",
+        "text": "Born in Olney, Maryland, and raised in Vermont, Miller broke into mainstream comics in the late 1970s before turning Marvel's Daredevil into a sensation. Alongside introducing enduring characters such as Elektra and the ninja syndicate The Hand, he infused superhero pages with crime-fiction tension and martial-arts choreography. In 1986, he reshaped DC Comics forever with Batman: The Dark Knight Returns—a dystopian, psychologically layered portrait of an aging Bruce Wayne that helped usher in a darker, more mature era of superhero storytelling—followed by Batman: Year One with artist David Mazzucchelli. Those works, alongside his acclaimed Wolverine collaboration with Chris Claremont, permanently elevated the creative standing of comic book writers and artists."
+      },
+      {
+        "subtitle": "Sin City, 300, and Hollywood's Graphic Novel Era",
+        "text": "In the 1990s, Miller stepped away from corporate franchises to champion creator-owned storytelling at Dark Horse Comics. His black-and-white crime anthology Sin City stripped visual storytelling down to pure shadow, negative space, and hard-boiled monologue, while his historical epic 300 reimagined the Battle of Thermopylae with sweeping widescreen panels. Both properties leaped onto movie screens—with Miller co-directing the groundbreaking 2005 Sin City film alongside Robert Rodriguez and inspiring Zack Snyder's stylized 2006 adaptation of 300. Together with his Batman sagas, Miller's work became a blueprint for 21st-century comic-book filmmaking, leaving an indelible imprint on both the printed page and modern cinema."
+      }
+    ],
+    "author": {
+      "name": "Trevor Holloway",
+      "role": "Entertainment & Culture Reporter",
+      "bio": "Writes on film, streaming media, live cultural events, and the business of modern entertainment.",
+      "image": "/images/author-trevor-holloway.jpg",
+      "slug": "trevor-holloway",
+      "email": "trevor.holloway@tangentweekly.com"
+    }
+  },
+  {
+    "category": "entertainment",
     "title": "‘GTA VI’ finally reveals the actors, voices and familiar names behind Vice City",
     "slug": "gta-vi-actors-voices-familiar-names-vice-city",
     "image": "/images/gta-vi-actors-voices.webp",

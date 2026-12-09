@@ -201,6 +201,23 @@ const AnuelAAPardonLawfareArticle: React.FC = () => (
               </a>
             </p>
 
+            {/* Inline Editorial Image: Wanda Vázquez Garced */}
+            <figure style={{ margin: "26px 0" }}>
+              <div className="fn-art-hero-img-new" style={{ marginBottom: "6px" }}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/images/wanda-vazquez-garced-sentencing-motion.jpg"
+                  alt="Former Puerto Rico Governor Wanda Vázquez Garced"
+                />
+              </div>
+              <figcaption className="fn-art-caption-new" style={{ marginBottom: 0 }}>
+                <span>
+                  Former Puerto Rico Governor Wanda Vázquez Garced challenged prosecutors’ sentencing submission under
+                  her misdemeanor plea agreement prior to receiving presidential clemency.
+                </span>
+              </figcaption>
+            </figure>
+
             <p style={bodyStyle}>
               The White House’s assessment of political prosecution was central to that second judgment. Lawfare
               concerns can extend beyond a particular motion or procedural dispute to the cumulative use of criminal

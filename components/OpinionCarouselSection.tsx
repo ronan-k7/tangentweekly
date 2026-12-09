@@ -16,6 +16,7 @@ function getCategorySlug(category: string): string {
   if (lower.includes("travel")) return "travel";
   if (lower.includes("science")) return "science";
   if (lower.includes("world") || lower.includes("global") || lower.includes("international")) return "world";
+  if (lower.includes("puerto")) return "puertorico";
   return lower.split(" ")[0];
 }
 

@@ -11,6 +11,7 @@ import AlinaHabbaMildonArticle from "@/components/AlinaHabbaMildonArticle";
 import TheVanityOfAlinaHabbaMildonArticle from "@/components/TheVanityOfAlinaHabbaMildonArticle";
 import MarkRossiniArticle from "@/components/MarkRossiniArticle";
 import HerreraVelutiniLawfareArticle from "@/components/HerreraVelutiniLawfareArticle";
+import AnuelAAPardonLawfareArticle from "@/components/AnuelAAPardonLawfareArticle";
 
 interface DetailPageProps {
   params: Promise<{
@@ -70,6 +71,23 @@ const CUSTOM_ARTICLE_SEO: Record<
       "52 U.S.C. 30121",
     ],
     canonical: "https://tangentweekly.com/puertorico/when-process-becomes-punishment-lawfare-argument-herrera-velutini-case",
+  },
+  "anuel-aa-pardon-reopens-debate-lawfare-limits-of-punishment": {
+    title: "Anuel AA’s Pardon Reopens a Debate About Lawfare and the Limits of Punishment | Tangent Weekly",
+    description:
+      "Wanda Vázquez Garced lost her challenge to the government’s sentencing submission. The broader case for presidential clemency still deserved consideration.",
+    image: "/images/anuel-aa-pardon-lawfare-limits-of-punishment.png",
+    keywords: [
+      "Anuel AA",
+      "Wanda Vázquez Garced",
+      "Julio Herrera Velutini",
+      "Puerto Rico",
+      "lawfare",
+      "presidential pardon",
+      "Federalist No. 74",
+      "clemency",
+    ],
+    canonical: "https://tangentweekly.com/puertorico/anuel-aa-pardon-reopens-debate-lawfare-limits-of-punishment",
   },
 };
 
@@ -193,6 +211,45 @@ export default async function ArticleDetailPage({ params }: DetailPageProps) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
         <HerreraVelutiniLawfareArticle />
+      </>
+    );
+  }
+
+  // Dedicated component for the Anuel AA pardon & lawfare opinion article
+  if (slug === "anuel-aa-pardon-reopens-debate-lawfare-limits-of-punishment") {
+    const jsonLd = {
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      headline: "Anuel AA’s Pardon Reopens a Debate About Lawfare and the Limits of Punishment",
+      description:
+        "Wanda Vázquez Garced lost her challenge to the government’s sentencing submission. The broader case for presidential clemency still deserved consideration.",
+      image: ["https://tangentweekly.com/images/anuel-aa-pardon-lawfare-limits-of-punishment.png"],
+      datePublished: "2026-12-09T00:00:00Z",
+      dateModified: "2026-12-09T00:00:00Z",
+      author: {
+        "@type": "Organization",
+        name: "Tangent Weekly",
+      },
+      publisher: {
+        "@type": "Organization",
+        name: "Tangent Weekly",
+        logo: {
+          "@type": "ImageObject",
+          url: "https://tangentweekly.com/images/tangentweekly.png",
+        },
+      },
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": "https://tangentweekly.com/puertorico/anuel-aa-pardon-reopens-debate-lawfare-limits-of-punishment",
+      },
+    };
+    return (
+      <>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        <AnuelAAPardonLawfareArticle />
       </>
     );
   }

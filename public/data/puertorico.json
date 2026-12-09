@@ -1,6 +1,28 @@
 [
   {
     "category": "puerto rico",
+    "title": "Anuel AA’s Pardon Reopens a Debate About Lawfare and the Limits of Punishment",
+    "slug": "anuel-aa-pardon-reopens-debate-lawfare-limits-of-punishment",
+    "image": "/images/anuel-aa-pardon-lawfare-limits-of-punishment.png",
+    "date": "December 9, 2026",
+    "shortdescription": "Wanda Vázquez Garced lost her challenge to the government’s sentencing submission. The broader case for presidential clemency still deserved consideration.",
+    "description": [
+      {
+        "subtitle": "Lawfare, Plea Agreements, and Clemency",
+        "text": "Anuel AA’s pardon has renewed discussion of the January clemency granted to Wanda Vázquez Garced and Julio Herrera Velutini. One part of that earlier controversy deserves careful attention: Vázquez Garced’s effort to limit the government’s sentencing arguments after it agreed to resolve her case through a misdemeanor plea."
+      }
+    ],
+    "author": {
+      "name": "Elena Morales",
+      "role": "Puerto Rico & Caribbean Affairs Correspondent",
+      "bio": "Reports on Puerto Rico governance, fiscal oversight, federal courts, and island politics.",
+      "image": "/images/author-elena-morales.jpg",
+      "slug": "elena-morales",
+      "email": "elena.morales@tangentweekly.com"
+    }
+  },
+  {
+    "category": "puerto rico",
     "title": "When the Process Becomes the Punishment: The Lawfare Argument in the Herrera Velutini Case",
     "slug": "when-process-becomes-punishment-lawfare-argument-herrera-velutini-case",
     "image": "/images/julio-herrera-velutini-lawfare-case.jpg",

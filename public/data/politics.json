@@ -1,6 +1,36 @@
 [
   {
     "category": "politics",
+    "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
+    "slug": "trumps-plan-to-fund-dc-projects-with-tiktok-settlement-shortchanges-national-parks",
+    "image": "/images/trump-dc-projects-tiktok-settlement-national-parks.webp",
+    "date": "December 10, 2026",
+    "shortdescription": "Conservation groups and lawmakers warn that routing $300 million from TikTok's federal privacy settlement into a National Park Service account for Washington monument and ballroom projects sidelines a $24 billion nationwide park maintenance backlog.",
+    "description": [
+      {
+        "subtitle": "Settlement Millions Routed to Capital Construction",
+        "text": "The Trump administration’s plan to channel $300 million from a federal privacy settlement with TikTok and parent company ByteDance into high-profile Washington, D.C., construction projects has triggered sharp criticism from conservation advocates and congressional Democrats. Under the August 2026 settlement—totaling up to $400 million to resolve allegations that the platform unlawfully collected children’s personal data—TikTok made an initial $300 million payment. Rather than depositing the sum into the U.S. Treasury’s general fund or dedicating it to consumer-protection remedies, federal officials routed the money into a National Park Service (NPS) account traditionally used for public donations, earmarking it for capital projects including a proposed 250-foot triumphal arch and White House ballroom upgrades."
+      },
+      {
+        "subtitle": "Park Advocates Point to a $24 Billion Maintenance Backlog",
+        "text": "Park preservation organizations, including the National Parks Conservation Association, the Sierra Club, and Public Employees for Environmental Responsibility (PEER), argue that using an NPS-linked account to underwrite ceremonial Washington projects shortchanges the broader park system. Advocates note that the National Park Service faces a deferred maintenance backlog exceeding $24 billion across major sites such as Yellowstone, Yosemite, and the Grand Canyon, ranging from deteriorating roads and water systems to understaffed visitor centers. Critics contend that routing a nine-figure corporate penalty through a park donation mechanism creates the misleading impression of park funding while bypassing urgent conservation and infrastructure needs."
+      },
+      {
+        "subtitle": "Constitutional Authority and White House Defense",
+        "text": "Opponents on Capitol Hill have also raised separation-of-powers objections, arguing that directing settlement proceeds without explicit congressional authorization undermines Congress’s constitutional power of the purse. President Donald Trump, Vice President JD Vance, and Attorney General Todd Blanche have defended the arrangement, with Trump stating that he feels entitled to deploy the proceeds for the enhancement of the nation’s capital. Administration officials maintain that the Justice Department vetted the transfer and determined it to be legally permissible, setting up a likely clash over appropriations oversight and federal settlement rules in the new Congress."
+      }
+    ],
+    "author": {
+      "name": "Jonathan Hayes",
+      "role": "Chief Political Correspondent",
+      "bio": "Reports on federal policy, executive actions, congressional oversight, and Washington political institutions.",
+      "image": "/images/author-jonathan-hayes.jpg",
+      "slug": "jonathan-hayes",
+      "email": "jonathan.hayes@tangentweekly.com"
+    }
+  },
+  {
+    "category": "politics",
     "title": "Voters delivered a rebuke. But Trump is sticking to his agenda",
     "slug": "voters-delivered-rebuke-trump-sticking-to-his-agenda",
     "image": "/images/trump-agenda-voter-rebuke.webp",

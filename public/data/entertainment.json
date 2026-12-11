@@ -1,6 +1,36 @@
 [
   {
     "category": "entertainment",
+    "title": "Out of the shadows: ‘Dracula’ and ‘Frankenstein’ movies will enter the public domain in 2027",
+    "slug": "out-of-the-shadows-dracula-and-frankenstein-movies-enter-public-domain-2027",
+    "image": "/images/dracula-frankenstein-public-domain-2027.webp",
+    "date": "December 11, 2026",
+    "shortdescription": "Universal Pictures' iconic 1931 horror classics starring Bela Lugosi and Boris Karloff will enter the U.S. public domain on January 1, 2027, freeing the films' famous visuals and dialogue—though trademark and sequel limits still apply.",
+    "description": [
+      {
+        "subtitle": "Two 1931 Horror Landmarks Reach the 95-Year Milestone",
+        "text": "On January 1, 2027, two of cinema’s most recognizable monsters will step into the U.S. public domain. Universal Pictures’ 1931 classics Dracula—directed by Tod Browning and starring Bela Lugosi—and Frankenstein—directed by James Whale and starring Boris Karloff—are reaching the end of their 95-year copyright term under American law. While Bram Stoker’s 1897 novel and Mary Shelley’s 1818 book have been free to adapt for decades, the 1931 screen versions cemented the modern pop-culture image of both characters. Film historians note that the arrival of both foundational talkies in the public domain marks one of the most consequential copyright expirations for Hollywood’s Golden Age."
+      },
+      {
+        "subtitle": "What Becomes Free to Use—From Lugosi’s Cape to Karloff’s Bolts",
+        "text": "For independent filmmakers, illustrators, game developers, and theater producers, the expiration unlocks specific cinematic inventions that never appeared in Stoker’s or Shelley’s original prose. Beginning in 2027, creators will be free to screen, remix, sample, or build new stories around Lugosi’s aristocratic, silk-caped Count Dracula and his measured cadence, as well as Karloff’s flat-headed, neck-bolted Monster—an iconic design created by Universal makeup pioneer Jack Pierce. Movie-original dialogue that became cultural shorthand, including Colin Clive’s ecstatic 'It’s alive!' and Lugosi’s 'I never drink... wine,' also passes out of copyright protection alongside the 1931 films themselves."
+      },
+      {
+        "subtitle": "Trademark Boundaries and Sequel Caveats Remain",
+        "text": "Intellectual-property attorneys caution that entering the public domain does not mean every monster-related asset is fair game. Universal continues to hold active trademarks tied to its studio branding, modern merchandising, and theme-park properties, meaning new creators cannot market projects in a way that misleads consumers into thinking they are official studio releases. In addition, elements introduced in later sequels—such as Elsa Lanchester’s streaked-hair Bride in 1935’s Bride of Frankenstein or comedic pairings from later decades—remain under separate copyright terms until their own 95-year clocks run out. Even with those guardrails, archivists and indie studios expect a surge of restorations, stage adaptations, and fresh genre reinterpretations once the calendar turns to 2027."
+      }
+    ],
+    "author": {
+      "name": "Trevor Holloway",
+      "role": "Entertainment & Culture Reporter",
+      "bio": "Writes on film, streaming media, live cultural events, and the business of modern entertainment.",
+      "image": "/images/author-trevor-holloway.jpg",
+      "slug": "trevor-holloway",
+      "email": "trevor.holloway@tangentweekly.com"
+    }
+  },
+  {
+    "category": "entertainment",
     "title": "Comic book icon Frank Miller, creator of ‘Sin City’ and ‘300', dies at 69",
     "slug": "comic-book-icon-frank-miller-creator-of-sin-city-and-300-dies-at-69",
     "image": "/images/frank-miller-sin-city-300-tribute.webp",

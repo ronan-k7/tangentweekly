@@ -1,6 +1,36 @@
 [
   {
     "category": "technology",
+    "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+    "slug": "social-security-administration-cuts-off-computer-connections-from-states-amid-cyberattacks",
+    "image": "/images/ssa-cuts-state-computer-connections-cyberattacks.jpg",
+    "date": "December 13, 2026",
+    "shortdescription": "The Social Security Administration temporarily severed data links with state unemployment insurance programs to shield federal records—including Social Security numbers and death registries—from a wave of state-level cyberattacks.",
+    "description": [
+      {
+        "subtitle": "Federal Agency Isolates State Unemployment Data Links",
+        "text": "The Social Security Administration has temporarily cut off certain computer connections with state-run unemployment insurance programs as part of an urgent effort to protect its core federal networks from a wave of cyberattacks targeting state government systems. Agency officials moved preemptively to sever automated data-exchange links after recent intrusions against state infrastructure raised concern that attackers could use compromised state portals as a bridge into federal databases. Those federal repositories hold some of the nation's most sensitive personal information, including records tied to Social Security numbers and the national database of deaths. By isolating vulnerable connections immediately, the agency sought to ensure that state-level breaches could not cascade into federal identity-verification systems."
+      },
+      {
+        "subtitle": "Impact on New Unemployment Claims and State Processing",
+        "text": "While the emergency disconnection was designed to safeguard federal records, it immediately created operational friction for state labor agencies that rely on real-time Social Security verification to process benefits. Without direct automated access to SSA identity and death-record checks, states face added hurdles when validating new unemployment insurance applications—potentially slowing approvals for newly jobless workers. Officials noted that ongoing benefit disbursements to existing recipients are expected to experience far less disruption, as recurring payment pipelines do not depend on the same initial identity-verification handshakes. State workforce agencies are coordinating with federal technicians on interim verification procedures while security reviews proceed."
+      },
+      {
+        "subtitle": "Path to Restoration and Federal-State Network Security",
+        "text": "The Social Security Administration emphasized that the suspension is temporary and said cybersecurity teams are actively evaluating how to safely restore connections for state systems that were not compromised or that pass rigorous security verification. Federal cybersecurity specialists note that intergovernmental data links—long built for administrative efficiency—have become a growing focal point for defense as state and local agencies face persistent ransomware and credential-theft campaigns. Going forward, agencies are expected to enforce stricter zero-trust authentication, continuous endpoint validation, and segmented API gateways before re-establishing automated federal-state data bridges."
+      }
+    ],
+    "author": {
+      "name": "Rachel Whitmore",
+      "role": "Senior Technology & AI Correspondent",
+      "bio": "Covers artificial intelligence, cybersecurity, semiconductor supply chains, and enterprise technology policy.",
+      "image": "/images/author-rachel-whitmore.jpg",
+      "slug": "rachel-whitmore",
+      "email": "rachel.whitmore@tangentweekly.com"
+    }
+  },
+  {
+    "category": "technology",
     "title": "South Korean battery maker LG Energy Solution resumes production following cyberattack",
     "slug": "south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack",
     "image": "/images/lg-energy-solution-resumes-production-cyberattack.webp",

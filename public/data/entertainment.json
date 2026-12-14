@@ -1,6 +1,36 @@
 [
   {
     "category": "entertainment",
+    "title": "Pop culture in 2026: A year of big comebacks, big weddings, a lonely monkey and a beloved hippo",
+    "slug": "pop-culture-in-2026-big-comebacks-weddings-lonely-monkey-beloved-hippo",
+    "image": "/images/pop-culture-2026-comebacks-weddings.webp",
+    "date": "December 14, 2026",
+    "shortdescription": "From blockbuster returns by Beyoncé, BTS, and Grand Theft Auto VI to high-profile celebrity weddings and viral animal stars like Punch the macaque and internet-famous pygmy hippos, 2026 delivered unforgettable cultural moments.",
+    "description": [
+      {
+        "subtitle": "Blockbuster Comebacks Dominate Screens and Stages",
+        "text": "If one theme defined pop culture in 2026, it was the triumphant return of cultural juggernauts. Across music, fashion, gaming, and cinema, audiences flocked back to familiar icons—from Beyoncé commanding attention at the Met Gala and BTS reuniting on the global stage to the long-awaited arrival of Grand Theft Auto VI. Movie theaters likewise leaned on enduring legends, with Spider-Man and classical epics drawing massive box-office crowds alongside splashy fashion revivals. Industry observers noted that after years of fragmented streaming habits, shared event releases and nostalgic returns once again proved capable of uniting global audiences in real time."
+      },
+      {
+        "subtitle": "Celebrity Weddings and Viral Animal Hearts",
+        "text": "Away from movie premieres and stadium tours, 2026’s social feeds alternated between lavish celebrity wedding celebrations and deeply emotional stories from the animal kingdom. Few internet figures captured more sympathy than Punch, a young Japanese macaque at Japan’s Ichikawa City Zoo who drew millions of devoted followers after being photographed clinging to a large stuffed orangutan plushie for comfort while struggling to fit in with his troop—a poignant story that sparked outpourings of grief when he passed away late in the year. Meanwhile, internet-beloved hippos—continuing the viral wave set by pygmy hippo sensations such as Moo Deng and zoo favorite Fiona—kept millions glued to livestreams and zoo updates."
+      },
+      {
+        "subtitle": "Why Shared Moments Still Matter in a Fragmented Feed",
+        "text": "Cultural critics looking back at 2026 say the year’s eclectic mix—pairing billion-dollar entertainment franchises and A-list nuptials with tender, everyday animal stories—showed how audiences crave both spectacle and sincerity. Whether debating red-carpet couture, dissecting a major video-game launch, or rooting for a shy zoo macaque holding onto a plush toy, viewers gravitated toward stories that sparked collective conversation. As entertainment studios and social platforms head into 2027, 2026 stands out as a year when mega-comebacks and unexpected viral stars shared the same cultural spotlight."
+      }
+    ],
+    "author": {
+      "name": "Trevor Holloway",
+      "role": "Entertainment & Culture Reporter",
+      "bio": "Writes on film, streaming media, live cultural events, and the business of modern entertainment.",
+      "image": "/images/author-trevor-holloway.jpg",
+      "slug": "trevor-holloway",
+      "email": "trevor.holloway@tangentweekly.com"
+    }
+  },
+  {
+    "category": "entertainment",
     "title": "Out of the shadows: ‘Dracula’ and ‘Frankenstein’ movies will enter the public domain in 2027",
     "slug": "out-of-the-shadows-dracula-and-frankenstein-movies-enter-public-domain-2027",
     "image": "/images/dracula-frankenstein-public-domain-2027.webp",

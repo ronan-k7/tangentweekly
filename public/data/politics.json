@@ -1,6 +1,36 @@
 [
   {
     "category": "politics",
+    "title": "A strong rebuke of Trump’s Epstein veto is a preview of how his influence may wane as a lame duck",
+    "slug": "trump-epstein-veto-override-signals-waning-lame-duck-influence",
+    "image": "/images/trump-epstein-veto-override-congress.webp",
+    "date": "December 18, 2026",
+    "shortdescription": "Congress overwhelmingly overturned President Donald Trump's veto of legislation requiring greater transparency in the Jeffrey Epstein investigation, exposing divisions within the Republican Party and raising questions about his political influence during the final two years of his presidency.",
+    "description": [
+      {
+        "subtitle": "Congress Delivers Overwhelming Bipartisan Rebuke to Trump",
+        "text": "The United States Congress delivered a significant political setback to President Donald Trump on Thursday, December 17, by overriding his veto of legislation intended to secure the release of additional government records related to Jeffrey Epstein. The House of Representatives voted 415-5 in favor of overturning the veto, followed by a 98-1 vote in the Senate. Both chambers comfortably exceeded the constitutionally required two-thirds majority, allowing the legislation to become law without presidential approval. Trump had opposed the measure on constitutional grounds, arguing that its provisions could compromise the privacy of victims and witnesses while interfering with executive authority over sensitive investigative material. However, lawmakers from both parties maintained that stronger transparency measures were necessary to address concerns surrounding the Justice Department's handling of the records."
+      },
+      {
+        "subtitle": "Republican Defiance Signals Potential Shift in Presidential Influence",
+        "text": "The congressional override carries broader political significance because it occurred while Republicans still controlled both chambers of Congress. Following Democratic victories in the November 2026 midterm elections, Trump faces the prospect of a less cooperative legislature when the new Congress convenes in January. Republican lawmakers who have frequently supported the administration demonstrated their willingness to depart from the president's position on an issue commanding substantial bipartisan support. The dispute also exposed continuing disagreements over the government's handling of Epstein-related documents, despite Trump's previous commitments to transparency. While the vote does not establish that Republicans will abandon his wider policy agenda, it suggests that individual lawmakers may increasingly prioritize constituent demands and their own political interests as the administration approaches its final two years."
+      },
+      {
+        "subtitle": "Democratic Congressional Control Presents New Challenges for the White House",
+        "text": "With Democrats preparing to assume control of Congress in January 2027, the veto override offers an early indication of the institutional challenges that could confront Trump during the remainder of his presidency. Democratic lawmakers are expected to pursue expanded congressional oversight and investigations into administration policies, while the White House retains its constitutional authority to veto future legislation. The new Epstein transparency law establishes additional mechanisms for challenging government decisions to withhold investigative records, increasing pressure on the Justice Department to justify its disclosure practices. Potential legal disputes over implementation and privacy protections could nevertheless complicate the release process. Although Trump continues to exercise substantial executive authority, the congressional rebuke illustrates how bipartisan opposition can limit presidential influence when lawmakers unite around a common objective."
+      }
+    ],
+    "author": {
+      "name": "Jonathan Hayes",
+      "role": "Chief Political Correspondent",
+      "bio": "Reports on federal policy, executive actions, congressional oversight, and Washington political institutions.",
+      "image": "/images/author-jonathan-hayes.jpg",
+      "slug": "jonathan-hayes",
+      "email": "jonathan.hayes@tangentweekly.com"
+    }
+  },
+  {
+    "category": "politics",
     "title": "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
     "slug": "trumps-plan-to-fund-dc-projects-with-tiktok-settlement-shortchanges-national-parks",
     "image": "/images/trump-dc-projects-tiktok-settlement-national-parks.webp",
